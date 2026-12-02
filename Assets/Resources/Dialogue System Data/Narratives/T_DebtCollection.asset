@@ -15,7 +15,47 @@ MonoBehaviour:
   <NodeLinks>k__BackingField:
   - <BaseNodeGuid>k__BackingField: 55fe1e58-7853-45d2-8b6f-80820273628a
     <PortName>k__BackingField: Next
-    <TargetNodeGuid>k__BackingField: 4db7ac62-2b9e-4862-88f5-96a9e52a4217
+    <TargetNodeGuid>k__BackingField: b92c6331-beab-49ed-a906-265dcf84edda
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  - <BaseNodeGuid>k__BackingField: c42229c1-d6d7-42e8-aa7c-cbef4ce7f969
+    <PortName>k__BackingField: Pay the money
+    <TargetNodeGuid>k__BackingField: 81ce48ad-9ff3-4f94-a23b-cfed3860a52f
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: DebtPaymentSuccessful
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: True
+      <Enabled>k__BackingField: 1
+  - <BaseNodeGuid>k__BackingField: c42229c1-d6d7-42e8-aa7c-cbef4ce7f969
+    <PortName>k__BackingField: Fallback
+    <TargetNodeGuid>k__BackingField: c39379c0-bbe2-4432-8252-7b1dc97f0b05
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  - <BaseNodeGuid>k__BackingField: b92c6331-beab-49ed-a906-265dcf84edda
+    <PortName>k__BackingField: Output
+    <TargetNodeGuid>k__BackingField: c42229c1-d6d7-42e8-aa7c-cbef4ce7f969
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  - <BaseNodeGuid>k__BackingField: c39379c0-bbe2-4432-8252-7b1dc97f0b05
+    <PortName>k__BackingField: I will pay next time.
+    <TargetNodeGuid>k__BackingField: 370f9b60-efb8-4853-bcee-b8dfaa368a70
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: DebtPaymentArrears
+      <Operator>k__BackingField: 5
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 1
+  - <BaseNodeGuid>k__BackingField: c39379c0-bbe2-4432-8252-7b1dc97f0b05
+    <PortName>k__BackingField: Fallback
+    <TargetNodeGuid>k__BackingField: d91cabea-d5ba-4e89-b4fd-afa8d7207973
     <Condition>k__BackingField:
       <VariableName>k__BackingField: 
       <Operator>k__BackingField: 0
@@ -29,7 +69,40 @@ MonoBehaviour:
     entryPoint: 1
     isCheckpoint: 0
     disableAlreadyChosenOptions: 0
-  - guid: 4db7ac62-2b9e-4862-88f5-96a9e52a4217
+  - guid: c42229c1-d6d7-42e8-aa7c-cbef4ce7f969
+    dialogue:
+    - <CharacterName>k__BackingField: Loan Shark
+      <Content>k__BackingField: Let see...
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 487, y: 195}
+    transitionNode: 0
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: 81ce48ad-9ff3-4f94-a23b-cfed3860a52f
+    dialogue:
+    - <CharacterName>k__BackingField: Loan Shark
+      <Content>k__BackingField: Good, I will come back week. don't forget to prepare
+        the money.
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: Returning... <event:ReturnToMainHub>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 1716, y: 178}
+    transitionNode: 1
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: b92c6331-beab-49ed-a906-265dcf84edda
     dialogue:
     - <CharacterName>k__BackingField: Loan Shark
       <Content>k__BackingField: Good morning. I'm here to collect your scheduled
@@ -39,12 +112,57 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
     - <CharacterName>k__BackingField: Loan Shark
-      <Content>k__BackingField: I hope you've prepared the money this time.
+      <Content>k__BackingField: I hope you've prepared the money this time.<event:AttemptDebtPayment>
       <HideCharacter>k__BackingField: 0
       <DialogueEvent>k__BackingField:
         m_PersistentCalls:
           m_Calls: []
-    position: {x: 232, y: 186}
+    position: {x: 209, y: 195}
+    transitionNode: 1
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: c39379c0-bbe2-4432-8252-7b1dc97f0b05
+    dialogue:
+    - <CharacterName>k__BackingField: Loan Shark
+      <Content>k__BackingField: Huh, you don't have the money?<event:RegisterMissedPayment>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 1719, y: 304}
+    transitionNode: 0
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: 370f9b60-efb8-4853-bcee-b8dfaa368a70
+    dialogue:
+    - <CharacterName>k__BackingField: Loan Shark
+      <Content>k__BackingField: Fine, but there is no next time.
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: Returning... <event:ReturnToMainHub>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 2945, y: 404}
+    transitionNode: 1
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: d91cabea-d5ba-4e89-b4fd-afa8d7207973
+    dialogue:
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: Game Over
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 2945, y: 289}
     transitionNode: 1
     entryPoint: 0
     isCheckpoint: 0

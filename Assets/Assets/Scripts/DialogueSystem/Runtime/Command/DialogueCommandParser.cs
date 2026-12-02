@@ -49,6 +49,8 @@ namespace DialogueSystem.Runtime.Command
         
         private const string EventRegexString = "<event:(?<event>" + RemainderRegex + ")>";
         private static readonly Regex EventRegex = new (EventRegexString);
+        private const string BackgroundRegexString = "<bg:(?<background>[^>]+)>";
+        private static readonly Regex BackgroundRegex = new(BackgroundRegexString);
 
         private const string VariableAddRegexString = "<add:(?<variable>.*?):(?<amount>-?\\d+(?:\\.\\d+)?)>";
         private static readonly Regex VariableAddRegex = new(VariableAddRegexString);
@@ -152,6 +154,7 @@ namespace DialogueSystem.Runtime.Command
             message = HandleEventTags(message, result);
             message = HandleVariableAddTags(message, result);
             message = HandleVariableSetTags(message, result);
+            message = HandleBackgroundTags(message, result);
 
             return new ParsedMessage
             {
@@ -420,5 +423,32 @@ namespace DialogueSystem.Runtime.Command
             processedMessage = Regex.Replace(processedMessage, EventRegexString, "");
             return processedMessage;
         }
+
+        private static string HandleBackgroundTags(
+            string processedMessage,
+            ICollection<CommandData> result)
+        {
+            var backgroundMatches = BackgroundRegex.Matches(processedMessage);
+
+            foreach (Match match in backgroundMatches)
+            {
+                var backgroundName = match.Groups["background"].Value.Trim();
+
+                result.Add(new CommandData
+                {
+                    StartPosition = VisibleCharactersUpToIndex(
+                        processedMessage,
+                        match.Index
+                    ),
+                    Type = DialogueCommandType.BackgroundChange,
+                    StringValue = backgroundName,
+                    MustExecute = true
+                });
+            }
+
+            return BackgroundRegex.Replace(processedMessage, "");
+        }
+
+
     }
 }

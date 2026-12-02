@@ -1,0 +1,1679 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d50752db9e472b8d367dcf46cdbad8, type: 3}
+  m_Name: DemoNarrative
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.DialogueContainer
+  <NodeLinks>k__BackingField:
+  - <BaseNodeGuid>k__BackingField: 3474641b-3506-4587-b5a2-1c45efea27d4
+    <PortName>k__BackingField: Next
+    <TargetNodeGuid>k__BackingField: 7ea1b60e-3962-4b0b-8313-55ec0a48f0c9
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  - <BaseNodeGuid>k__BackingField: 7ea1b60e-3962-4b0b-8313-55ec0a48f0c9
+    <PortName>k__BackingField: Output
+    <TargetNodeGuid>k__BackingField: e76b134b-20e4-4403-9d4a-e0448bdf683d
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  - <BaseNodeGuid>k__BackingField: e76b134b-20e4-4403-9d4a-e0448bdf683d
+    <PortName>k__BackingField: Output
+    <TargetNodeGuid>k__BackingField: 8e9b18a4-9a9b-4447-adf1-226c50ed4991
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  - <BaseNodeGuid>k__BackingField: 8e9b18a4-9a9b-4447-adf1-226c50ed4991
+    <PortName>k__BackingField: Output
+    <TargetNodeGuid>k__BackingField: afce285e-7b13-41c2-9f8d-816fd835937e
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  - <BaseNodeGuid>k__BackingField: afce285e-7b13-41c2-9f8d-816fd835937e
+    <PortName>k__BackingField: "\u0E01\u0E25\u0E31\u0E1A\u0E2B\u0E49\u0E2D\u0E07\u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13\u0E42\u0E14\u0E22\u0E44\u0E21\u0E48\u0E17\u0E33\u0E2D\u0E30\u0E44\u0E23"
+    <TargetNodeGuid>k__BackingField: 885dce86-583a-4103-9cf2-ae0a22d1ff46
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  - <BaseNodeGuid>k__BackingField: afce285e-7b13-41c2-9f8d-816fd835937e
+    <PortName>k__BackingField: "\u0E1E\u0E32\u0E40\u0E18\u0E2D\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E43\u0E19\u0E2B\u0E49\u0E2D\u0E07\u0E01\u0E48\u0E2D\u0E19"
+    <TargetNodeGuid>k__BackingField: 7859999a-0222-4bd6-9ac5-6ead428a0c0e
+    <Condition>k__BackingField:
+      <VariableName>k__BackingField: 
+      <Operator>k__BackingField: 0
+      <ComparisonValue>k__BackingField: 
+      <Enabled>k__BackingField: 0
+  <DialogueNodeData>k__BackingField:
+  - guid: 3474641b-3506-4587-b5a2-1c45efea27d4
+    dialogue: []
+    position: {x: 100, y: 200}
+    transitionNode: 0
+    entryPoint: 1
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: 7ea1b60e-3962-4b0b-8313-55ec0a48f0c9
+    dialogue:
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<bg:Office>\u0E27\u0E31\u0E19\u0E17\u0E35\u0E48\u0E18\u0E23\u0E23\u0E21\u0E14\u0E32<p:normal>
+        \u0E01\u0E32\u0E23\u0E17\u0E33\u0E07\u0E32\u0E19\u0E41\u0E1A\u0E1A\u0E04\u0E19\u0E1B\u0E01\u0E15\u0E34<p:normal>
+        \u0E43\u0E0A\u0E49\u0E0A\u0E35\u0E27\u0E34\u0E15\u0E44\u0E1B\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E41\u0E04\u0E48\u0E43\u0E2B\u0E49\u0E2D\u0E22\u0E48\u0E39\u0E23\u0E2D\u0E14\u0E44\u0E1B\u0E43\u0E19\u0E41\u0E15\u0E48\u0E25\u0E30\u0E27\u0E31\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E0A\u0E35\u0E27\u0E34\u0E15\u0E02\u0E2D\u0E07\u0E1C\u0E21\u0E19\u0E31\u0E49\u0E19<p:normal>
+        \u0E44\u0E23\u0E49\u0E0B\u0E36\u0E48\u0E07\u0E04\u0E27\u0E32\u0E21\u0E15\u0E37\u0E48\u0E19\u0E40\u0E15\u0E49\u0E19<p:normal>
+        \u0E40\u0E1B\u0E47\u0E19\u0E0A\u0E35\u0E27\u0E34\u0E15\u0E02\u0E2D\u0E07\u0E04\u0E19\u0E18\u0E23\u0E23\u0E21\u0E14\u0E32<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E15\u0E48\u0E16\u0E36\u0E07\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E07\u0E31\u0E49\u0E19<p:tiny>\u0E01\u0E47\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E23<p:normal>
+        \u0E40\u0E1E\u0E23\u0E32\u0E30\u0E01\u0E32\u0E23\u0E30\u0E1E\u0E22\u0E32\u0E22\u0E32\u0E21\u0E08\u0E30\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19\u0E41\u0E1B\u0E25\u0E07<p:normal>
+        \u0E21\u0E31\u0E19\u0E40\u0E2B\u0E19\u0E37\u0E48\u0E2D\u0E22\u0E40\u0E01\u0E34\u0E19\u0E44\u0E1B<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E1C\u0E21<p:tiny>\u0E1E\u0E2D\u0E43\u0E08\u0E01\u0E31\u0E1A\u0E01\u0E32\u0E23\u0E43\u0E0A\u0E49\u0E0A\u0E35\u0E27\u0E34\u0E15\u0E44\u0E1B\u0E27\u0E31\u0E19\u0E46<p:normal>
+        \u0E1C\u0E21\u0E1E\u0E2D\u0E43\u0E08\u0E41\u0E25\u0E49\u0E27<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E1C\u0E21\u0E1E\u0E2D\u0E43\u0E08\u0E41\u0E25\u0E49\u0E27<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E1E\u0E19\u0E31\u0E01\u0E07\u0E32\u0E19\u0E0A\u0E32\u0E22"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D<p:long> \u0E42\u0E17\u0E29\u0E17\u0E35\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>
+        \u0E41\u0E15\u0E48\u0E1E\u0E2D\u0E14\u0E35\u0E2B\u0E31\u0E27\u0E2B\u0E19\u0E49\u0E32\u0E40\u0E02\u0E32\u0E40\u0E23\u0E35\u0E22\u0E01\u0E04\u0E38\u0E13\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2D\u0E49\u0E2D<p:normal> \u0E04\u0E23\u0E31\u0E1A<p:tiny>\u0E08\u0E30\u0E44\u0E1B\u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E19\u0E35\u0E49\u0E25\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E2B\u0E31\u0E27\u0E2B\u0E19\u0E49\u0E32\u0E21\u0E31\u0E01\u0E08\u0E30\u0E40\u0E23\u0E35\u0E22\u0E01\u0E43\u0E2B\u0E49\u0E1C\u0E21\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E2A\u0E31\u0E48\u0E07\u0E07\u0E32\u0E19\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E21\u0E35\u0E40\u0E2B\u0E15\u0E38\u0E1C\u0E25<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E2A\u0E38\u0E14\u0E17\u0E49\u0E32\u0E22\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07\u0E19\u0E31\u0E48\u0E07\u0E17\u0E33
+        OT \u0E17\u0E38\u0E01\u0E17\u0E35\u0E40\u0E25\u0E22)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E04\u0E38\u0E13\u0E40\u0E14\u0E34\u0E19\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B<p:tiny><bg:BossOffice><sfx:openDoor>\u0E43\u0E19\u0E2B\u0E49\u0E2D\u0E07\u0E01\u0E23\u0E30\u0E08\u0E01\u0E17\u0E35\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E17\u0E35\u0E48\u0E17\u0E33\u0E07\u0E32\u0E19\u0E02\u0E2D\u0E07\u0E2B\u0E31\u0E27\u0E2B\u0E19\u0E49\u0E32<p:tiny>\u0E14\u0E49\u0E27\u0E22\u0E04\u0E27\u0E32\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E2B\u0E48\u0E2D\u0E40\u0E2B\u0E35\u0E48\u0E22\u0E27<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D\u0E04\u0E37\u0E2D<p:normal> \u0E44\u0E21\u0E48\u0E17\u0E23\u0E32\u0E1A\u0E27\u0E48\u0E32\u0E2B\u0E31\u0E27\u0E2B\u0E19\u0E49\u0E32\u0E21\u0E35\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E2D\u0E30\u0E44\u0E23\u2014<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2B\u0E31\u0E27\u0E2B\u0E19\u0E49\u0E32"
+      <Content>k__BackingField: "\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E01\u0E47\u0E1A\u0E02\u0E49\u0E32\u0E27\u0E02\u0E2D\u0E07<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E40\u0E04\u0E25\u0E35\u0E22\u0E23\u0E4C\u0E42\u0E15\u0E4A\u0E30\u0E01\u0E48\u0E2D\u0E19\u0E08\u0E30\u0E27\u0E31\u0E19\u0E19\u0E35\u0E49\u0E14\u0E49\u0E27\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E4A\u0E30<p:short> \u0E2B\u0E21\u0E32\u0E22\u0E04\u0E27\u0E32\u0E21\u0E27\u0E48\u0E32\u0E22\u0E31\u0E07\u0E44\u0E07<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2B\u0E31\u0E27\u0E2B\u0E19\u0E49\u0E32"
+      <Content>k__BackingField: "\u0E44\u0E25\u0E48\u0E2D\u0E2D\u0E01<p:normal> \u0E1A\u0E23\u0E34\u0E29\u0E31\u0E17\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E01\u0E32\u0E23\u0E04\u0E19\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E41\u0E01\u0E25\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E15\u0E48\u0E2B\u0E31\u0E27\u0E2B\u0E19\u0E49\u0E32<p:normal>
+        \u0E17\u0E33\u0E44\u0E21\u0E1C\u0E21\u0E16\u0E36\u0E07<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2B\u0E31\u0E27\u0E2B\u0E19\u0E49\u0E32"
+      <Content>k__BackingField: "\u0E40\u0E1A\u0E37\u0E49\u0E2D\u0E07\u0E1A\u0E19\u0E40\u0E02\u0E32\u0E2A\u0E31\u0E48\u0E07\u0E21\u0E32<p:normal>
+        \u0E43\u0E2B\u0E49\u0E15\u0E31\u0E14\u0E1A\u0E38\u0E04\u0E25\u0E32\u0E01\u0E23\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E08\u0E33\u0E40\u0E1B\u0E47\u0E19\u0E2D\u0E2D\u0E01<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E44\u0E21\u0E48\u0E08\u0E33\u0E40\u0E1B\u0E47\u0E19<p:long>
+        \u0E17\u0E31\u0E49\u0E07\u0E46 \u0E17\u0E35\u0E48<p:short>\u0E1C\u0E21\u0E17\u0E33\u0E07\u0E32\u0E19\u0E44\u0E14\u0E49\u0E14\u0E35\u0E21\u0E32\u0E42\u0E14\u0E22\u0E15\u0E25\u0E2D\u0E14<p:normal>
+        \u0E41\u0E15\u0E48\u0E17\u0E38\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E08\u0E1A\u0E25\u0E07\u0E41\u0E04\u0E48\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E1E\u0E23\u0E34\u0E1A\u0E15\u0E32\u0E40\u0E14\u0E35\u0E22\u0E27)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E02\u0E49\u0E32\u0E43\u0E08\u0E41\u0E25\u0E49\u0E27\u0E04\u0E23\u0E31\u0E1A<p:normal><bg:Office><sfx:closeDoor>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E1A\u0E32\u0E07\u0E17\u0E35<p:normal> \u0E1C\u0E21\u0E2D\u0E32\u0E08\u0E08\u0E30\u0E23\u0E39\u0E49\u0E2D\u0E22\u0E39\u0E48\u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E44\u0E14\u0E49<p:tiny>\u0E27\u0E48\u0E32\u0E21\u0E31\u0E19\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E41\u0E1A\u0E1A\u0E19\u0E35\u0E49<p:normal>
+        \u0E1C\u0E21\u0E16\u0E36\u0E07\u0E44\u0E14\u0E49\u0E22\u0E2D\u0E21\u0E23\u0E31\u0E1A\u0E2A\u0E16\u0E32\u0E19\u0E30\u0E01\u0E32\u0E23\u0E19\u0E35\u0E49\u0E44\u0E14\u0E49\u0E43\u0E19\u0E17\u0E31\u0E19\u0E17\u0E35)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E04\u0E38\u0E13\u0E04\u0E48\u0E32\u0E02\u0E2D\u0E07\u0E1C\u0E21<p:tiny>\u0E15\u0E48\u0E2D\u0E1A\u0E23\u0E34\u0E29\u0E31\u0E17\u0E19\u0E35\u0E49<p:normal>
+        \u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E21\u0E35\u0E2D\u0E22\u0E39\u0E48\u0E15\u0E31\u0E49\u0E07\u0E41\u0E15\u0E48\u0E41\u0E23\u0E01\u0E41\u0E25\u0E49\u0E27<p:normal>
+        \u0E1C\u0E21\u0E01\u0E47\u0E41\u0E04\u0E48\u0E1E\u0E19\u0E31\u0E01\u0E07\u0E32\u0E19\u0E40\u0E07\u0E34\u0E19\u0E40\u0E14\u0E37\u0E2D\u0E19<p:tiny>\u0E17\u0E35\u0E48\u0E08\u0E49\u0E32\u0E07\u0E21\u0E32\u0E43\u0E2B\u0E21\u0E48\u0E44\u0E14\u0E49)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E07\u0E31\u0E49\u0E19\u0E1C\u0E21<p:tiny>\u0E02\u0E2D\u0E15\u0E31\u0E27\u0E44\u0E1B\u0E40\u0E01\u0E47\u0E1A\u0E02\u0E2D\u0E07\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<bg:Apartment><sfx:openDoor>\u0E43\u0E19\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14<p:short>\u0E01\u0E47\u0E44\u0E14\u0E49\u0E01\u0E25\u0E31\u0E1A\u0E1A\u0E49\u0E32\u0E19<p:normal>
+        <sfx:closeDoor>\u0E40\u0E2B\u0E19\u0E37\u0E48\u0E2D\u0E22\u0E08\u0E31\u0E07<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E44\u0E1B\u0E2D\u0E32\u0E1A\u0E19\u0E49\u0E33<p:normal>
+        \u0E2B\u0E32\u0E2D\u0E30\u0E44\u0E23\u0E01\u0E34\u0E19<p:normal> \u0E41\u0E25\u0E49\u0E27\u0E19\u0E2D\u0E19\u0E14\u0E35\u0E01\u0E27\u0E48\u0E32<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2A\u0E48\u0E27\u0E19\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E2B\u0E32\u0E07\u0E32\u0E19\u0E43\u0E2B\u0E21\u0E48<p:normal>
+        \u0E04\u0E48\u0E2D\u0E22\u0E04\u0E34\u0E14\u0E1E\u0E23\u0E38\u0E48\u0E07\u0E19\u0E35\u0E49\u0E25\u0E30\u0E01\u0E31\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E43\u0E19\u0E02\u0E13\u0E30\u0E01\u0E33\u0E25\u0E31\u0E07\u0E40\u0E14\u0E34\u0E19\u0E44\u0E1B\u0E2D\u0E32\u0E1A\u0E19\u0E49\u0E33<p:normal>
+        \u0E04\u0E38\u0E13\u0E01\u0E47\u0E40\u0E2B\u0E25\u0E37\u0E2D\u0E1A\u0E44\u0E1B\u0E40\u0E2B\u0E47\u0E19<p:tiny>\u0E01\u0E23\u0E30\u0E14\u0E32\u0E1A\u0E08\u0E14\u0E2B\u0E21\u0E32\u0E22\u0E1A\u0E49\u0E32\u0E07\u0E2D\u0E22\u0E48\u0E32\u0E07<p:normal>
+        \u0E15\u0E01\u0E2D\u0E22\u0E39\u0E48\u0E2B\u0E19\u0E49\u0E32\u0E1B\u0E23\u0E30\u0E15\u0E39\u0E2D\u0E1E\u0E32\u0E23\u0E4C\u0E17\u0E40\u0E21\u0E49\u0E19\u0E17\u0E4C<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2B\u0E37\u0E2D<p:long> \u0E08\u0E14\u0E2B\u0E21\u0E32\u0E22?<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E43\u0E04\u0E23\u0E08\u0E30\u0E2A\u0E48\u0E07\u0E08\u0E14\u0E2B\u0E21\u0E32\u0E22\u0E08\u0E23\u0E34\u0E07\u0E46
+        \u0E43\u0E19\u0E22\u0E38\u0E04\u0E19\u0E35\u0E49<p:normal> \u0E2B\u0E23\u0E37\u0E2D\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E1E\u0E27\u0E01\u0E2B\u0E25\u0E2D\u0E01\u0E02\u0E32\u0E22\u0E02\u0E2D\u0E07<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2B\u0E30?!<p:short> \u0E19\u0E35\u0E49\u0E21\u0E31\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E08\u0E14\u0E2B\u0E21\u0E32\u0E22"
+      <Content>k__BackingField: "\u0E1E\u0E48\u0E2D\u0E01\u0E31\u0E1A\u0E41\u0E21\u0E48\u0E44\u0E1B\u0E02\u0E2D\u0E01\u0E39\u0E49\u0E40\u0E07\u0E34\u0E19\u0E21\u0E32\u0E19\u0E34\u0E14\u0E2B\u0E19\u0E48\u0E2D\u0E22\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E08\u0E30\u0E44\u0E1B
+        honeymoon \u0E40\u0E25\u0E22\u0E2D\u0E22\u0E32\u0E01\u0E08\u0E30\u0E43\u0E2B\u0E49\u0E25\u0E39\u0E01<p:normal>
+        \u0E0A\u0E48\u0E27\u0E22\u0E08\u0E48\u0E32\u0E22\u0E43\u0E19\u0E23\u0E30\u0E2B\u0E27\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E1E\u0E48\u0E2D\u0E41\u0E21\u0E48\u0E44\u0E21\u0E48\u0E2D\u0E22\u0E39\u0E48<p:normal>
+        \u0E40\u0E2B\u0E47\u0E19\u0E27\u0E48\u0E32\u0E25\u0E39\u0E01\u0E44\u0E14\u0E49\u0E07\u0E32\u0E19\u0E41\u0E25\u0E49\u0E27\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E07\u0E31\u0E49\u0E19\u0E04\u0E07\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E23\u0E19\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E08\u0E14\u0E2B\u0E21\u0E32\u0E22"
+      <Content>k__BackingField: "\u0E14\u0E49\u0E27\u0E22\u0E23\u0E31\u0E01\u0E41\u0E25\u0E30\u0E04\u0E27\u0E32\u0E21\u0E04\u0E34\u0E14\u0E16\u0E36\u0E07<p:normal>
+        \u2014\u0E1E\u0E48\u0E2D\u0E41\u0E21\u0E48<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E2D\u0E30\u0E44\u0E23\u0E27\u0E30\u0E40\u0E19\u0E35\u0E48\u0E22<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E17\u0E35\u0E48\u0E1A\u0E2D\u0E01\u0E27\u0E48\u0E32\u0E01\u0E39\u0E49\u0E40\u0E07\u0E34\u0E19\u0E08\u0E30\u0E44\u0E1B\u0E40\u0E2D\u0E32\u0E21\u0E32\u0E08\u0E32\u0E01\u0E44\u0E2B\u0E19<p:normal>
+        \u0E17\u0E31\u0E49\u0E07\u0E1E\u0E48\u0E2D\u0E17\u0E31\u0E49\u0E07\u0E41\u0E21\u0E48\u0E01\u0E47\u0E44\u0E21\u0E48\u0E21\u0E35\u0E07\u0E32\u0E19
+        \u0E2B\u0E23\u0E37\u0E2D\u0E1A\u0E49\u0E32\u0E19<p:normal> \u0E43\u0E04\u0E23\u0E21\u0E31\u0E19\u0E08\u0E30\u0E44\u0E1B\u0E43\u0E2B\u0E49\u0E01\u0E39\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E19\u0E30<p:normal>
+        \u0E17\u0E33\u0E44\u0E21\u0E48\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E25\u0E32\u0E07\u0E44\u0E21\u0E48\u0E14\u0E35\u0E0A\u0E2D\u0E1A\u0E01\u0E25<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<sfx:doorbell>\u0E15\u0E34\u0E4A\u0E07\u0E15\u0E48\u0E2D\u0E07<p:tiny>
+        \u0E15\u0E34\u0E49\u0E07\u0E15\u0E48\u0E2D\u0E07<p:tiny>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E14\u0E36\u0E01\u0E02\u0E19\u0E32\u0E14\u0E19\u0E35\u0E49<p:normal>
+        \u0E17\u0E33\u0E44\u0E21\u0E16\u0E36\u0E07\u0E21\u0E35\u0E04\u0E19\u0E21\u0E32\u0E01\u0E14\u0E01\u0E01\u0E23\u0E30\u0E14\u0E34\u0E48\u0E07\u0E2B\u0E19\u0E49\u0E32\u0E1A\u0E49\u0E32\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<sfx:knock>\u0E01\u0E4A\u0E2D\u0E01 \u0E01\u0E4A\u0E2D\u0E01
+        \u0E01\u0E4A\u0E2D\u0E01<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E22\u0E31\u0E07\u0E44\u0E07\u0E01\u0E47\u0E44\u0E1B\u0E40\u0E1B\u0E34\u0E14\u0E1B\u0E23\u0E30\u0E01\u0E48\u0E2D\u0E19\u0E25\u0E30\u0E01\u0E31\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<bg:CorridorApartment><sfx:openDoor>\u0E1E\u0E2D\u0E40\u0E1B\u0E34\u0E14\u0E1B\u0E23\u0E30\u0E15\u0E39\u0E01\u0E47\u0E40\u0E08\u0E2D\u0E01\u0E31\u0E1A<p:normal>
+        \u0E0A\u0E32\u0E22\u0E23\u0E48\u0E32\u0E07\u0E22\u0E31\u0E01\u0E29\u0E4C\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17\u0E2A\u0E35\u0E14\u0E33<p:normal>
+        \u0E22\u0E37\u0E19\u0E2D\u0E22\u0E39\u0E48\u0E2B\u0E19\u0E49\u0E32\u0E1B\u0E23\u0E30\u0E15\u0E39<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D<p:normal> \u0E44\u0E21\u0E48\u0E17\u0E23\u0E32\u0E1A\u0E27\u0E48\u0E32\u0E04\u0E38\u0E13\u0E40\u0E1B\u0E47\u0E19\u0E43\u0E04\u0E23<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E04\u0E19\u0E17\u0E27\u0E07\u0E2B\u0E19\u0E35\u0E49<p:normal>
+        \u0E1E\u0E48\u0E2D\u0E01\u0E31\u0E1A\u0E41\u0E21\u0E48\u0E41\u0E01\u0E22\u0E37\u0E21\u0E40\u0E07\u0E34\u0E19\u0E08\u0E32\u0E01\u0E1E\u0E27\u0E01\u0E40\u0E23\u0E32\u0E44\u0E1B<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E43\u0E2A\u0E48\u0E17\u0E35\u0E48\u0E19\u0E35\u0E49\u0E44\u0E27\u0E49
+        \u0E40\u0E1B\u0E47\u0E19\u0E17\u0E35\u0E48\u0E2D\u0E22\u0E39\u0E48<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E2B\u0E19\u0E35\u0E49\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14<p:normal>
+        1,000,000 \u0E1A\u0E32\u0E17<p:read> \u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E1E\u0E27\u0E01\u0E09\u0E31\u0E19\u0E08\u0E30\u0E21\u0E32\u0E23\u0E31\u0E1A\u0E44\u0E1B\u0E40\u0E07\u0E34\u0E19\u0E17\u0E38\u0E01\u0E2A\u0E31\u0E1B\u0E14\u0E32\u0E2B\u0E4C<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "1,000,000 \u0E1A\u0E32\u0E17!!!<p:long> \u0E1E\u0E27\u0E01\u0E04\u0E38\u0E13\u0E25\u0E49\u0E2D\u0E40\u0E25\u0E48\u0E19\u0E43\u0E0A\u0E48\u0E44\u0E2B\u0E21<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E2E\u0E36<p:normal> \u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E08\u0E23\u0E34\u0E07\u0E40\u0E27\u0E49\u0E22<p:tiny>
+        \u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E08\u0E30\u0E43\u0E0A\u0E49\u0E27\u0E34\u0E18\u0E35\u0E44\u0E2B\u0E19\u0E01\u0E47\u0E44\u0E14\u0E49<p:short>
+        \u0E02\u0E2D\u0E43\u0E2B\u0E49\u0E40\u0E07\u0E34\u0E19\u0E21\u0E32<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E40\u0E02\u0E49\u0E32\u0E43\u0E08\u0E44\u0E2B\u0E21!<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D\u2026<p:normal> \u0E04\u0E23\u0E31\u0E1A<p:normal>
+        \u0E08\u0E30\u0E19\u0E33\u0E40\u0E07\u0E34\u0E19\u0E21\u0E32\u0E43\u0E2B\u0E49\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E25\u0E49\u0E27\u0E16\u0E49\u0E32\u0E40\u0E01\u0E34\u0E14<p:normal>
+        \u0E08\u0E48\u0E32\u0E22\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u2014<p:tiny>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E15\u0E01\u0E17\u0E39\u0E19\u0E48\u0E32!<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E15\u0E01\u0E17\u0E39\u0E19\u0E48\u0E32?<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E40\u0E15\u0E23\u0E35\u0E22\u0E21\u0E02\u0E36\u0E49\u0E19\u0E40\u0E23\u0E37\u0E2D\u0E44\u0E1B\u0E15\u0E01\u0E17\u0E39\u0E19\u0E48\u0E32\u0E08\u0E19\u0E01\u0E27\u0E48\u0E32\u0E08\u0E30\u0E43\u0E0A\u0E49\u0E2B\u0E19\u0E35\u0E49\u0E2B\u0E21\u0E14<p:normal>
+        \u0E40\u0E02\u0E49\u0E32\u0E43\u0E08!<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E04\u0E23\u0E31\u0E1A<p:normal> \u0E17\u0E23\u0E32\u0E1A\u0E41\u0E08\u0E48\u0E21\u0E41\u0E08\u0E49\u0E07\u0E41\u0E25\u0E49\u0E27\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E40\u0E08\u0E2D\u0E01\u0E31\u0E19\u0E2A\u0E31\u0E1B\u0E14\u0E32\u0E2B\u0E4C\u0E2B\u0E19\u0E49\u0E32<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E25\u0E49\u0E27\u0E40\u0E08\u0E2D\u0E01\u0E31\u0E19\u0E04\u0E23\u0E31\u0E1A<p:normal><bg:Apartment>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<sfx:closeDoor>\u0E40\u0E2E\u0E48\u0E2D~<p:normal>
+        \u0E27\u0E31\u0E19\u0E19\u0E35\u0E49\u0E21\u0E31\u0E19\u0E27\u0E31\u0E19\u0E2D\u0E30\u0E44\u0E23\u0E01\u0E31\u0E19\u0E27\u0E30<p:normal>
+        \u0E42\u0E14\u0E19\u0E44\u0E25\u0E48\u0E2D\u0E2D\u0E01\u0E44\u0E21\u0E48\u0E1E\u0E2D
+        \u0E22\u0E31\u0E07\u0E21\u0E35\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E2B\u0E19\u0E35\u0E49\u0E2D\u0E35\u0E01<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E04\u0E48\u0E2D\u0E22\u0E04\u0E34\u0E14\u0E1E\u0E23\u0E38\u0E48\u0E07\u0E19\u0E35\u0E49<p:normal>
+        \u0E27\u0E31\u0E19\u0E19\u0E35\u0E49\u0E02\u0E2D\u0E19\u0E2D\u0E19\u0E01\u0E48\u0E2D\u0E19<p:normal>
+        \u0E40\u0E2B\u0E19\u0E37\u0E48\u0E2D\u0E22\u0E0A\u0E34\u0E1B<p:tiny> \u0E1A\u0E49\u0E32\u0E07\u0E1E\u0E2D\u0E15\u0E37\u0E48\u0E19\u0E21\u0E32\u0E17\u0E38\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E01\u0E31\u0E1A\u0E21\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E01\u0E47\u0E44\u0E14\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E43\u0E0A\u0E48<p:normal> \u0E19\u0E35\u0E49\u0E01\u0E47\u0E41\u0E04\u0E48\u0E1D\u0E31\u0E19\u0E23\u0E49\u0E32\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 232, y: 200}
+    transitionNode: 1
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: e76b134b-20e4-4403-9d4a-e0448bdf683d
+    dialogue:
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "-<p:normal>\u0E40\u0E0A\u0E49\u0E32\u0E27\u0E31\u0E19\u0E15\u0E48\u0E2D\u0E21\u0E32<p:normal>-<add:Day:1>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2D\u0E48\u0E32<p:normal> \u0E1D\u0E48\u0E32\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E04\u0E38\u0E49\u0E19\u0E40\u0E04\u0E22<p:normal>\u2014\u0E0B\u0E30\u0E17\u0E35\u0E48\u0E44\u0E2B\u0E19<p:tiny>\u0E01\u0E47\u0E2B\u0E49\u0E2D\u0E07\u0E1C\u0E21\u0E19\u0E35\u0E49\u0E40\u0E2B\u0E25\u0E30\u0E44\u0E21\u0E48\u0E21\u0E35\u0E2D\u0E30\u0E44\u0E23\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19<p:normal>
+        \u0E1E\u0E39\u0E14\u0E16\u0E36\u0E07\u0E44\u0E21\u0E48\u0E21\u0E35\u0E2D\u0E30\u0E44\u0E23\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19<p:normal>
+        \u0E2A\u0E16\u0E32\u0E19\u0E40\u0E2D\u0E07\u0E01\u0E47\u0E44\u0E21\u0E48\u0E21\u0E35\u0E2D\u0E30\u0E44\u0E23\u0E40\u0E1B\u0E25\u0E35\u0E48\u0E22\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2B\u0E19\u0E35\u0E49\u0E41\u0E25\u0E30 \u0E07\u0E32\u0E19\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E21\u0E35<p:normal>
+        \u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E1D\u0E31\u0E19\u0E23\u0E49\u0E32\u0E22
+        \u0E41\u0E15\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E27\u0E32\u0E21\u0E40\u0E1B\u0E47\u0E19\u0E08\u0E23\u0E34\u0E07<p:normal>
+        \u0E0B\u0E36\u0E48\u0E07\u0E16\u0E49\u0E32\u0E16\u0E32\u0E21\u0E1C\u0E21<p:tiny>
+        \u0E1A\u0E32\u0E07\u0E17\u0E35\u0E2D\u0E32\u0E08\u0E08\u0E30\u0E41\u0E22\u0E48\u0E01\u0E27\u0E48\u0E32\u0E1D\u0E31\u0E19\u0E23\u0E49\u0E32\u0E22\u0E2D\u0E35\u0E01<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2E\u0E48\u0E2D<p:normal> \u0E22\u0E31\u0E07\u0E44\u0E07\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07\u0E44\u0E1B\u0E1E\u0E22\u0E32\u0E22\u0E32\u0E21\u0E2B\u0E32\u0E07\u0E32\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E17\u0E35\u0E48\u0E08\u0E30\u0E21\u0E35\u0E44\u0E2D\u0E40\u0E14\u0E35\u0E22\u0E43\u0E19\u0E01\u0E32\u0E23\u0E2B\u0E32\u0E40\u0E07\u0E34\u0E19<p:normal>
+        \u0E01\u0E47\u0E44\u0E1B\u0E2B\u0E32\u0E01\u0E32\u0E41\u0E1F<p:short> \u0E2A\u0E34\u0E48\u0E07\u0E1B\u0E23\u0E30\u0E14\u0E34\u0E29\u0E10\u0E4C\u0E17\u0E35\u0E48\u0E14\u0E35\u0E17\u0E35\u0E48\u0E2A\u0E38\u0E14\u0E17\u0E35\u0E48\u0E21\u0E19\u0E38\u0E29\u0E22\u0E4C\u0E40\u0E04\u0E22\u0E2A\u0E23\u0E49\u0E32\u0E07\u0E02\u0E35\u0E49\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E42\u0E2B<p:normal> \u0E14\u0E39\u0E40\u0E27\u0E25\u0E32\u0E41\u0E25\u0E49\u0E27
+        \u0E19\u0E35\u0E49\u0E40\u0E23\u0E32\u0E15\u0E37\u0E48\u0E19\u0E2A\u0E32\u0E22\u0E2B\u0E23\u0E2D<p:normal>
+        10 \u0E42\u0E21\u0E07\u0E01\u0E27\u0E48\u0E32\u0E25\u0E30<p:normal> \u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E19\u0E2D\u0E19\u0E40\u0E15\u0E47\u0E21\u0E2D\u0E34\u0E48\u0E21\u0E41\u0E1A\u0E1A\u0E19\u0E35\u0E49\u0E21\u0E32\u0E19\u0E32\u0E19\u0E40\u0E17\u0E48\u0E32\u0E44\u0E2B\u0E23\u0E41\u0E25\u0E49\u0E27\u0E19\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E44\u0E2B\u0E19\u0E46 \u0E41\u0E25\u0E49\u0E27<p:normal>
+        \u0E01\u0E47\u0E40\u0E2D\u0E32\u0E02\u0E22\u0E30\u0E44\u0E1B\u0E17\u0E34\u0E49\u0E07\u0E14\u0E49\u0E27\u0E22\u0E14\u0E35\u0E01\u0E27\u0E48\u0E32<p:normal>
+        \u0E43\u0E0A\u0E48\u0E27\u0E48\u0E32\u0E15\u0E49\u0E2D\u0E07\u0E44\u0E1B\u0E17\u0E33\u0E07\u0E32\u0E19\u0E0B\u0E30\u0E17\u0E35\u0E48\u0E44\u0E2B\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<sfx:openDoor>\u0E43\u0E19\u0E02\u0E13\u0E30\u0E17\u0E35\u0E48\u0E04\u0E38\u0E13\u0E01\u0E33\u0E25\u0E31\u0E07\u0E40\u0E1B\u0E34\u0E14\u0E1B\u0E23\u0E30\u0E15\u0E39<p:normal><bg:CorridorApartment>
+        \u0E01\u0E47\u0E44\u0E14\u0E49\u0E22\u0E34\u0E19\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E1B\u0E23\u0E30\u0E15\u0E39\u0E08\u0E32\u0E01\u0E14\u0E49\u0E32\u0E19\u0E02\u0E27\u0E32<p:normal><sfx:openDoor>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E40\u0E2E\u0E2D<p:normal> \u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19?<p:normal>
+        \u0E17\u0E31\u0E49\u0E07\u0E46 \u0E17\u0E35\u0E48\u0E2D\u0E22\u0E39\u0E48\u0E17\u0E35\u0E48\u0E21\u0E32\u0E44\u0E14\u0E49
+        1 \u0E1B\u0E35 \u0E01\u0E27\u0E48\u0E32\u0E46 \u0E41\u0E25\u0E49\u0E27<p:normal>
+        \u0E41\u0E15\u0E48\u0E1C\u0E21\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E40\u0E04\u0E22\u0E40\u0E2B\u0E47\u0E19\u0E04\u0E19\u0E17\u0E35\u0E48\u0E2D\u0E32\u0E28\u0E31\u0E22\u0E2D\u0E22\u0E39\u0E48\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19\u0E40\u0E25\u0E22\u0E2A\u0E31\u0E01\u0E04\u0E23\u0E31\u0E49\u0E07)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E14\u0E49\u0E27\u0E22\u0E04\u0E27\u0E32\u0E21\u0E2A\u0E07\u0E2A\u0E31\u0E22<p:normal>
+        \u0E04\u0E38\u0E13\u0E08\u0E36\u0E07\u0E40\u0E2B\u0E25\u0E37\u0E2D\u0E1A\u0E2A\u0E32\u0E22\u0E15\u0E23\u0E44\u0E1B\u0E21\u0E2D\u0E07<p:normal>
+        \u0E04\u0E19\u0E17\u0E35\u0E48\u0E40\u0E14\u0E34\u0E19\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E08\u0E32\u0E01\u0E2B\u0E49\u0E2D\u0E07\u0E02\u0E49\u0E32\u0E07\u0E46
+        \u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13<p:normal> \u0E42\u0E14\u0E22\u0E1E\u0E22\u0E32\u0E22\u0E32\u0E21\u0E44\u0E21\u0E48\u0E14\u0E39\u0E19\u0E48\u0E32\u0E2A\u0E07\u0E2A\u0E31\u0E22\u0E40\u0E01\u0E34\u0E19\u0E44\u0E1B<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<bg:CG01>\u0E2A\u0E34\u0E48\u0E07\u0E17\u0E35\u0E48\u0E04\u0E38\u0E13\u0E40\u0E2B\u0E47\u0E19\u0E04\u0E37\u0E2D\u0E1C\u0E39\u0E49\u0E2B\u0E0D\u0E34\u0E07\u0E17\u0E35\u0E48\u0E21\u0E35\u0E1C\u0E21\u0E14\u0E33\u0E22\u0E32\u0E27<p:normal>
+        \u0E43\u0E2A\u0E48\u0E41\u0E27\u0E48\u0E19\u0E15\u0E32 \u0E41\u0E25\u0E30\u0E21\u0E35\u0E01\u0E23\u0E30\u0E17\u0E35\u0E48\u0E2B\u0E19\u0E49\u0E32<p:normal>
+        \u0E16\u0E36\u0E07\u0E41\u0E27\u0E4A\u0E1A\u0E41\u0E23\u0E01 \u0E2D\u0E32\u0E08\u0E08\u0E30\u0E1F\u0E31\u0E07\u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E17\u0E35\u0E48\u0E21\u0E35\u0E23\u0E39\u0E1B\u0E25\u0E31\u0E01\u0E29\u0E13\u0E4C\u0E44\u0E21\u0E48\u0E2A\u0E27\u0E22\u0E07\u0E32\u0E21<p:normal>
+        \u0E41\u0E15\u0E48\u0E20\u0E32\u0E22\u0E43\u0E15\u0E49\u0E41\u0E27\u0E48\u0E19\u0E15\u0E32\u0E2A\u0E32\u0E21\u0E32\u0E23\u0E16\u0E2A\u0E31\u0E21\u0E1C\u0E31\u0E2A\u0E44\u0E14\u0E49
+        \u0E16\u0E36\u0E07\u0E40\u0E2A\u0E19\u0E48\u0E2B\u0E4C\u0E02\u0E2D\u0E07\u0E04\u0E27\u0E32\u0E21\u0E40\u0E1B\u0E47\u0E19\u0E1C\u0E39\u0E49\u0E43\u0E2B\u0E0D\u0E48<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E40\u0E18\u0E2D\u0E43\u0E2A\u0E48\u0E40\u0E2A\u0E37\u0E49\u0E2D\u0E17\u0E35\u0E48\u0E14\u0E39\u0E08\u0E30\u0E2B\u0E25\u0E30\u0E2B\u0E25\u0E27\u0E21\u0E08\u0E36\u0E07\u0E21\u0E2D\u0E07\u0E40\u0E2B\u0E47\u0E19\u0E2B\u0E19\u0E49\u0E32\u0E2D\u0E01\u0E44\u0E14\u0E49\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E0A\u0E31\u0E14\u0E40\u0E08\u0E19<p:normal>
+        \u0E41\u0E25\u0E30 \u0E23\u0E39\u0E1B\u0E23\u0E48\u0E32\u0E07\u0E42\u0E14\u0E22\u0E23\u0E48\u0E27\u0E21\u0E40\u0E2D\u0E07\u0E01\u0E47\u0E14\u0E39\u0E21\u0E35\u0E04\u0E27\u0E32\u0E21\u0E2A\u0E21\u0E21\u0E32\u0E15\u0E23<p:normal>
+        \u0E2B\u0E32\u0E01\u0E43\u0E2A\u0E48\u0E40\u0E2A\u0E37\u0E49\u0E2D\u0E17\u0E35\u0E48\u0E21\u0E35\u0E41\u0E1F\u0E0A\u0E31\u0E48\u0E19\u0E41\u0E25\u0E30
+        \u0E16\u0E2D\u0E14\u0E41\u0E27\u0E48\u0E19\u0E17\u0E35\u0E48\u0E2B\u0E19\u0E32\u0E40\u0E15\u0E2D\u0E30<p:normal>
+        \u0E01\u0E47\u0E04\u0E07\u0E08\u0E30\u0E1C\u0E48\u0E32\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E19\u0E32\u0E07\u0E41\u0E1A\u0E1A\u0E44\u0E14\u0E49\u0E07\u0E48\u0E32\u0E22\u0E46
+        <p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<bg:CorridorApartment><em:surprised>\u0E40\u0E2D\u0E30!<p:tiny>
+        \u0E17\u0E33\u0E44\u0E21<em:embarrass> \u0E16\u0E36\u0E07<p:tiny>\u0E21\u0E35\u0E04\u0E19\u0E2D\u0E22\u0E39\u0E48<p:normal>
+        \u0E17\u0E31\u0E49\u0E07\u0E46 \u0E17\u0E35\u0E48<p:tiny>\u0E2A\u0E32\u0E22\u0E02\u0E19\u0E32\u0E14\u0E19\u0E35\u0E49\u0E41\u0E25\u0E49\u0E27<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:embarrass>\u0E40\u0E2D\u0E2D<p:normal> \u0E2A<p:tiny>\u2013\u0E2A\u0E27\u0E31\u0E2A\u0E14\u0E35\u0E04\u0E48\u0E30<p:normal>
+        \u0E22\u0E34\u0E19<p:tiny>\u0E14\u0E35\u0E17\u0E35\u0E48\u0E44\u0E14\u0E49\u0E23\u0E39\u0E49\u0E08\u0E31\u0E01<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2A\u0E27\u0E31\u0E2A\u0E14\u0E35\u0E04\u0E23\u0E31\u0E1A<p:normal>
+        \u0E40\u0E2D\u0E2D<p:normal> \u0E22\u0E34\u0E19\u0E14\u0E35\u0E17\u0E35\u0E48\u0E44\u0E14\u0E49\u0E23\u0E39\u0E49\u0E08\u0E31\u0E01\u0E40\u0E0A\u0E48\u0E19\u0E01\u0E31\u0E19<p:normal>
+        \u0E01\u0E33\u0E25\u0E31\u0E07\u0E21\u0E32\u0E17\u0E34\u0E49\u0E07\u0E02\u0E22\u0E30\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E01\u0E31\u0E19\u0E2B\u0E23\u0E2D\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:surprised>\u0E04\u0E48\u0E30<p:normal>.<p:tiny>.<p:tiny>.<p:tiny>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D\u2026<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: <em:embarrass>.<p:tiny>.<p:tiny>.<p:tiny>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: .<p:tiny>.<p:tiny>.<p:tiny>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E1A\u0E23\u0E23\u0E22\u0E32\u0E01\u0E32\u0E28<p:tiny>\u0E2D\u0E36\u0E14\u0E2D\u0E31\u0E14\u0E22\u0E31\u0E07\u0E44\u0E07\u0E44\u0E21\u0E48\u0E23\u0E39\u0E49)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E07\u0E31\u0E49\u0E19\u0E1C\u0E21\u0E02\u0E2D\u0E15\u0E31\u0E27\u0E01\u0E48\u0E2D\u0E19\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal><sfx:running><bg:Sidewalk>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19<p:normal>
+        \u0E14\u0E39\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E02\u0E35\u0E49\u0E2D\u0E32\u0E22\u0E08\u0E31\u0E07\u0E19\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E15\u0E23\u0E30\u0E01\u0E35\u0E49<p:normal> \u0E1C\u0E21\u0E08\u0E30\u0E17\u0E33\u0E2D\u0E30\u0E44\u0E23\u0E19\u0E30<p:normal>
+        \u0E2D\u0E49\u0E2D\u0E43\u0E0A\u0E48 \u0E01\u0E32\u0E41\u0E1F<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E1E\u0E2D\u0E04\u0E34\u0E14\u0E44\u0E14\u0E49\u0E41\u0E1A\u0E1A\u0E19\u0E31\u0E49\u0E19<p:normal>
+        \u0E04\u0E38\u0E13\u0E01\u0E47\u0E40\u0E14\u0E34\u0E19\u0E44\u0E1B\u0E17\u0E35\u0E48\u0E23\u0E49\u0E32\u0E19\u0E01\u0E32\u0E41\u0E1F<p:normal>
+        \u0E17\u0E35\u0E48\u0E2B\u0E48\u0E32\u0E07\u0E08\u0E32\u0E01\u0E1A\u0E49\u0E32\u0E19\u0E17\u0E35\u0E48\u0E04\u0E38\u0E13\u0E21\u0E32\u0E19\u0E34\u0E14\u0E2B\u0E19\u0E48\u0E2D\u0E22<p:normal>
+        \u0E40\u0E2B\u0E15\u0E38\u0E1C\u0E25\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E0B\u0E37\u0E49\u0E2D\u0E08\u0E32\u0E01\u0E17\u0E35\u0E48\u0E41\u0E16\u0E27\u0E1A\u0E49\u0E32\u0E19
+        \u0E40\u0E1E\u0E23\u0E32\u0E30\u0E21\u0E31\u0E19\u0E16\u0E39\u0E01\u0E01\u0E27\u0E48\u0E32<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E1E\u0E2D\u0E40\u0E14\u0E34\u0E19\u0E21\u0E32\u0E44\u0E14\u0E49\u0E0B\u0E31\u0E01\u0E1E\u0E31\u0E01<p:normal>
+        \u0E23\u0E49\u0E32\u0E19\u0E01\u0E32\u0E41\u0E1F\u0E17\u0E35\u0E48\u0E21\u0E35\u0E40\u0E1B\u0E34\u0E14\u0E08\u0E33\u0E2B\u0E19\u0E48\u0E32\u0E22\u0E43\u0E2B\u0E49\u0E40\u0E2B\u0E47\u0E19\u0E17\u0E31\u0E48\u0E27\u0E44\u0E1B\u0E01\u0E47\u0E40\u0E23\u0E34\u0E48\u0E21\u0E1B\u0E23\u0E32\u0E01\u0E0F\u0E02\u0E35\u0E49\u0E19\u0E43\u0E19\u0E21\u0E38\u0E21\u0E2A\u0E32\u0E22\u0E15\u0E32\u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E42\u0E14\u0E22\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E0A\u0E31\u0E01\u0E0A\u0E49\u0E32<p:normal>\u0E04\u0E38\u0E13\u0E01\u0E49\u0E32\u0E27\u0E40\u0E14\u0E34\u0E19\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E43\u0E19\u0E23\u0E49\u0E32\u0E19\u0E01\u0E32\u0E41\u0E1F<p:normal><sfx:openShopDoor><bg:Cafe>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E1E\u0E19\u0E31\u0E01\u0E07\u0E32\u0E19\u0E23\u0E49\u0E32\u0E19\u0E01\u0E32\u0E41\u0E1F"
+      <Content>k__BackingField: "\u0E22\u0E34\u0E19\u0E14\u0E35\u0E15\u0E49\u0E2D\u0E19\u0E23\u0E31\u0E1A\u0E04\u0E48\u0E30
+        <p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E1E\u0E19\u0E31\u0E01\u0E07\u0E32\u0E19\u0E17\u0E33\u0E04\u0E27\u0E32\u0E21\u0E15\u0E49\u0E2D\u0E19\u0E23\u0E31\u0E1A\u0E17\u0E35\u0E48\u0E04\u0E38\u0E49\u0E19\u0E40\u0E04\u0E22\u0E19\u0E31\u0E49\u0E19<p:normal>
+        \u0E17\u0E33\u0E43\u0E2B\u0E49\u0E04\u0E38\u0E13\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E27\u0E48\u0E32
+        \u0E15\u0E37\u0E48\u0E19\u0E2A\u0E32\u0E22<p:normal> \u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E44\u0E1B\u0E17\u0E33\u0E07\u0E32\u0E19<p:normal>
+        \u0E41\u0E25\u0E30 \u0E44\u0E14\u0E49\u0E21\u0E35\u0E40\u0E27\u0E25\u0E32\u0E04\u0E48\u0E2D\u0E22\u0E46
+        \u0E08\u0E34\u0E1A\u0E01\u0E32\u0E41\u0E1F<p:normal> \u0E0A\u0E31\u0E48\u0E07\u0E40\u0E1B\u0E47\u0E19\u0E01\u0E32\u0E23\u0E40\u0E23\u0E34\u0E48\u0E21\u0E27\u0E31\u0E19\u0E17\u0E35\u0E48\u0E14\u0E35\u0E08\u0E23\u0E34\u0E07\u0E46<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E2A\u0E48\u0E27\u0E19\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E02\u0E2D\u0E07\u0E2B\u0E19\u0E35\u0E49
+        \u0E01\u0E31\u0E1A\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E43\u0E19\u0E0A\u0E35\u0E27\u0E34\u0E15\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E25\u0E32\u0E22<p:normal>
+        \u0E04\u0E38\u0E13\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19\u0E43\u0E08\u0E27\u0E48\u0E32\u0E44\u0E27\u0E49\u0E04\u0E48\u0E2D\u0E22\u0E43\u0E2B\u0E49\u0E15\u0E31\u0E27\u0E04\u0E38\u0E13\u0E43\u0E19\u0E2D\u0E19\u0E32\u0E04\u0E15\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E08\u0E31\u0E14\u0E01\u0E32\u0E23<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E44\u0E23\u0E01\u0E47\u0E15\u0E32\u0E21<p:normal>
+        \u0E40\u0E21\u0E37\u0E48\u0E2D\u0E04\u0E38\u0E13\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E27\u0E48\u0E32\u0E27\u0E31\u0E19\u0E21\u0E31\u0E19\u0E44\u0E1B\u0E44\u0E14\u0E49\u0E14\u0E35\u0E40\u0E01\u0E34\u0E19\u0E44\u0E1B<p:normal>
+        \u0E04\u0E27\u0E32\u0E21\u0E42\u0E0A\u0E04\u0E23\u0E49\u0E32\u0E22\u0E01\u0E47\u0E21\u0E31\u0E01\u0E1A\u0E31\u0E07\u0E40\u0E01\u0E34\u0E14<p:normal>\u2014<sfx:bodyImpact>\u0E04\u0E38\u0E13\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E16\u0E36\u0E07\u0E41\u0E23\u0E07\u0E1A\u0E49\u0E32\u0E07\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E0A\u0E19\u0E40\u0E02\u0E49\u0E32\u0E17\u0E35\u0E48\u0E2B\u0E19\u0E49\u0E32\u0E17\u0E49\u0E2D\u0E07<p:normal>
+        \u0E17\u0E33\u0E43\u0E2B\u0E49\u0E04\u0E38\u0E13\u0E25\u0E49\u0E21\u0E25\u0E07\u0E1A\u0E19\u0E1E\u0E37\u0E49\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2D\u0E49\u0E32\u0E27<p:normal> \u0E2D\u0E30\u0E44\u0E23\u2014<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "<em:worry>\u0E15\u0E49\u0E2D\u0E07\u0E02\u0E2D\u0E42\u0E17\u0E29\u0E14\u0E49\u0E27\u0E22\u0E04\u0E48\u0E30<p:normal>
+        \u0E1E\u0E2D\u0E14\u0E35\u0E09\u0E31\u0E19\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E21\u0E2D\u0E07\u0E17\u0E32\u0E07<p:normal>
+        \u0E44\u0E21\u0E48\u0E17\u0E23\u0E32\u0E1A\u0E27\u0E48\u0E32\u0E40\u0E1B\u0E47\u0E19\u0E2D\u0E30\u0E44\u0E23\u0E44\u0E2B\u0E21\u0E04\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E1E\u0E2D\u0E2B\u0E31\u0E19\u0E2B\u0E19\u0E49\u0E32\u0E02\u0E35\u0E49\u0E19\u0E01\u0E47\u0E40\u0E08\u0E2D\u0E1C\u0E39\u0E49\u0E2B\u0E0D\u0E34\u0E07\u0E43\u0E2A\u0E48\u0E0A\u0E38\u0E14\u0E2A\u0E39\u0E17<p:normal>
+        \u0E14\u0E39\u0E41\u0E25\u0E49\u0E27\u0E19\u0E48\u0E32\u0E08\u0E30\u0E17\u0E33\u0E07\u0E32\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E1E\u0E19\u0E31\u0E01\u0E07\u0E32\u0E19\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28<p:normal>
+        \u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E01\u0E31\u0E1A\u0E04\u0E38\u0E13\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E44\u0E21\u0E48\u0E19\u0E32\u0E19\u0E21\u0E32\u0E19\u0E35\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E1E\u0E2D\u0E25\u0E2D\u0E07\u0E14\u0E39\u0E14\u0E35\u0E46<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E40\u0E2B\u0E47\u0E19\u0E44\u0E14\u0E49\u0E27\u0E48\u0E32<p:normal>
+        \u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E17\u0E35\u0E48\u0E43\u0E2A\u0E48\u0E41\u0E27\u0E48\u0E19\u0E2B\u0E19\u0E32\u0E21\u0E32\u0E01\u0E0B\u0E30\u0E08\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E1B\u0E44\u0E14\u0E49\u0E22\u0E32\u0E01\u0E17\u0E35\u0E48\u0E08\u0E30\u0E40\u0E2B\u0E47\u0E19\u0E41\u0E27\u0E27\u0E15\u0E32<p:normal>
+        \u0E2B\u0E23\u0E37\u0E2D\u0E43\u0E19\u0E17\u0E35\u0E48\u0E19\u0E35\u0E49
+        \u0E2D\u0E32\u0E08\u0E08\u0E30\u0E40\u0E2B\u0E21\u0E32\u0E30\u0E01\u0E27\u0E48\u0E32\u0E16\u0E49\u0E32\u0E1A\u0E2D\u0E01\u0E27\u0E48\u0E32\u0E21\u0E2D\u0E07\u0E44\u0E21\u0E48\u0E40\u0E2B\u0E47\u0E19\u0E15\u0E32\u0E40\u0E25\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E43\u0E19\u0E23\u0E30\u0E2B\u0E27\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E04\u0E38\u0E13\u0E04\u0E23\u0E38\u0E48\u0E19\u0E04\u0E34\u0E14\u0E16\u0E36\u0E07\u0E04\u0E27\u0E32\u0E21\u0E25\u0E35\u0E49\u0E25\u0E31\u0E1A\u0E02\u0E2D\u0E07\u0E41\u0E27\u0E48\u0E19\u0E15\u0E32\u0E04\u0E39\u0E48\u0E19\u0E31\u0E49\u0E19
+        <p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D<p:normal> \u0E15\u0E23\u0E07\u0E19\u0E31\u0E49\u0E19<p:tiny>\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E23\u0E43\u0E0A\u0E48\u0E44\u0E2B\u0E21\u0E04\u0E30
+        <p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E15\u0E23\u0E07\u0E19\u0E31\u0E49\u0E19?<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E04\u0E38\u0E13\u0E17\u0E33\u0E17\u0E48\u0E32\u0E17\u0E35\u0E48\u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E44\u0E21\u0E48\u0E40\u0E02\u0E49\u0E32\u0E43\u0E08\u0E27\u0E48\u0E32\u0E17\u0E33\u0E44\u0E21\u0E16\u0E36\u0E07\u0E44\u0E21\u0E48\u0E1E\u0E39\u0E14\u0E43\u0E2B\u0E49\u0E0A\u0E31\u0E14\u0E40\u0E08\u0E19<p:normal>
+        \u0E27\u0E48\u0E32\u0E15\u0E23\u0E07\u0E19\u0E31\u0E49\u0E19<p:tiny>\u0E2B\u0E21\u0E32\u0E22\u0E16\u0E36\u0E07\u0E15\u0E23\u0E07\u0E44\u0E2B\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E41\u0E15\u0E48\u0E1E\u0E2D\u0E40\u0E2B\u0E47\u0E19\u0E2A\u0E32\u0E22\u0E15\u0E32\u0E17\u0E35\u0E48\u0E21\u0E2D\u0E07\u0E44\u0E1B\u0E14\u0E49\u0E32\u0E19\u0E25\u0E49\u0E32\u0E07<p:normal>
+        \u0E04\u0E38\u0E13\u0E08\u0E36\u0E07\u0E2B\u0E31\u0E19\u0E2B\u0E19\u0E49\u0E32\u0E25\u0E07<p:normal>
+        \u0E41\u0E25\u0E30\u0E40\u0E2B\u0E47\u0E19\u0E04\u0E23\u0E32\u0E1A\u0E01\u0E32\u0E41\u0E1F\u0E17\u0E35\u0E48\u0E2B\u0E01\u0E08\u0E32\u0E01\u0E01\u0E23\u0E30\u0E0A\u0E19\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E0B\u0E31\u0E01\u0E04\u0E23\u0E39\u0E48<p:normal>
+        \u0E0B\u0E36\u0E48\u0E07\u0E2D\u0E22\u0E39\u0E48\u0E1E\u0E2D\u0E14\u0E35\u0E01\u0E31\u0E1A
+        <p:normal>\"\u0E02\u0E2D\u0E07\u0E2A\u0E33\u0E04\u0E31\u0E0D\" <p:normal>\u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E43\u0E04\u0E23\u0E1A\u0E2D\u0E01\u0E27\u0E48\u0E32\u0E27\u0E31\u0E19\u0E19\u0E35\u0E49\u0E01\u0E39\u0E42\u0E0A\u0E04\u0E14\u0E35\u0E27\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "\u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E09\u0E31\u0E19\u0E08\u0E30\u0E04\u0E48\u0E32\u0E0B\u0E31\u0E01\u0E23\u0E35\u0E14\u0E43\u0E2B\u0E49\u0E04\u0E48\u0E30<p:normal>
+        \u0E15\u0E49\u0E2D\u0E07\u0E02\u0E2D\u0E2D\u0E20\u0E31\u0E22\u0E08\u0E23\u0E34\u0E07\u0E46<p:normal>
+        \u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E23\u0E04\u0E23\u0E31\u0E1A<p:normal>
+        \u0E1C\u0E21\u0E21\u0E35<p:tiny>\u0E15\u0E31\u0E07\u2014"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E32\u0E08\u0E23\u0E34\u0E07\u0E46<p:normal>
+        \u0E1C\u0E21\u0E2D\u0E32\u0E08\u0E08\u0E30\u0E15\u0E49\u0E2D\u0E07\u0E02\u0E2D\u0E23\u0E31\u0E1A\u0E19\u0E49\u0E33\u0E43\u0E08\u0E19\u0E35\u0E49\u0E44\u0E27\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "<em:happy>\u0E2E\u0E36\u0E2E\u0E36<p:normal> \u0E44\u0E21\u0E48\u0E08\u0E33\u0E40\u0E1B\u0E47\u0E19\u0E15\u0E49\u0E2D\u0E07\u0E40\u0E01\u0E23\u0E07\u0E43\u0E08\u0E04\u0E48\u0E30<p:normal>
+        \u0E22\u0E31\u0E07\u0E44\u0E07\u0E21\u0E31\u0E19\u0E01\u0E47\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E27\u0E32\u0E21\u0E1C\u0E34\u0E14\u0E09\u0E31\u0E19\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<bg:WashingStore>-<p:normal>\u0E23\u0E49\u0E32\u0E19\u0E0B\u0E31\u0E01\u0E1C\u0E49\u0E32<p:normal>-"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: <em:default>.<p:tiny>.<p:tiny>.<p:tiny>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2D\u0E32\u0E01\u0E32\u0E28\u0E27\u0E31\u0E19\u0E19\u0E35\u0E49\u0E14\u0E35\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: .<p:tiny>.<p:tiny>.<p:tiny>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E19\u0E35\u0E49\u0E1C\u0E21\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E19\u0E1E\u0E39\u0E14\u0E44\u0E21\u0E48\u0E40\u0E01\u0E48\u0E07\u0E2B\u0E23\u0E37\u0E2D\u0E22\u0E31\u0E07\u0E44\u0E07<p:normal>
+        \u0E17\u0E33\u0E44\u0E21\u0E17\u0E38\u0E01\u0E04\u0E23\u0E31\u0E49\u0E07\u0E17\u0E35\u0E48\u0E1E\u0E39\u0E14\u0E01\u0E31\u0E1A\u0E1C\u0E39\u0E49\u0E2B\u0E0D\u0E34\u0E07\u0E16\u0E36\u0E07\u0E15\u0E48\u0E2D\u0E1A\u0E17\u0E2A\u0E19\u0E17\u0E19\u0E32\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E40\u0E25\u0E22)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E22\u0E31\u0E07\u0E44\u0E07\u0E01\u0E47\u0E15\u0E32\u0E21<p:normal>
+        \u0E16\u0E36\u0E07\u0E15\u0E23\u0E30\u0E01\u0E35\u0E48\u0E08\u0E30\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E2A\u0E31\u0E07\u0E40\u0E01\u0E15\u0E41\u0E15\u0E48<p:normal>
+        \u0E40\u0E18\u0E2D\u0E04\u0E19\u0E19\u0E35\u0E49\u0E2B\u0E38\u0E48\u0E19\u0E14\u0E35\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E01\u0E31\u0E19\u0E19\u0E30\u0E16\u0E36\u0E07\u0E08\u0E30\u0E21\u0E2D\u0E07\u0E44\u0E14\u0E49\u0E22\u0E32\u0E01<p:normal>
+        \u0E40\u0E1E\u0E23\u0E32\u0E30\u0E43\u0E2A\u0E48\u0E0A\u0E38\u0E14\u0E17\u0E35\u0E48\u0E14\u0E39\u0E21\u0E35\u0E04\u0E27\u0E32\u0E21\u0E40\u0E1B\u0E47\u0E19\u0E21\u0E37\u0E2D\u0E2D\u0E32\u0E0A\u0E35\u0E1E)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E19\u0E2D\u0E01\u0E08\u0E32\u0E01\u0E23\u0E39\u0E1B\u0E23\u0E48\u0E32\u0E07\u0E01\u0E47\u0E21\u0E35\u0E41\u0E27\u0E27\u0E15\u0E32\u0E17\u0E35\u0E48\u0E14\u0E39\u0E41\u0E2B\u0E25\u0E21\u0E04\u0E21<p:normal>
+        \u0E17\u0E35\u0E48\u0E41\u0E2D\u0E1A\u0E40\u0E2B\u0E47\u0E19\u0E44\u0E14\u0E49\u0E2B\u0E32\u0E01\u0E1E\u0E22\u0E32\u0E22\u0E32\u0E21\u0E08\u0E2D\u0E07\u0E21\u0E2D\u0E07\u0E14\u0E35\u0E46)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E41\u0E25\u0E49\u0E27\u0E01\u0E47<p:normal>\u0E21\u0E35\u0E1E\u0E27\u0E07\u0E01\u0E38\u0E0D\u0E41\u0E08\u0E40\u0E1B\u0E47\u0E19\u0E15\u0E31\u0E27\u0E01\u0E32\u0E23\u0E4C\u0E15\u0E39\u0E19\u0E19\u0E48\u0E32\u0E19\u0E31\u0E01\u0E14\u0E49\u0E27\u0E22)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E4A\u0E30<p:normal> \u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E27\u0E48\u0E32\u0E19\u0E31\u0E49\u0E19\u0E04\u0E37\u0E2D<p:normal>
+        \u0E0A\u0E34\u0E01\u0E38\u0E08\u0E31\u0E07 <p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "<em:worry>\u0E40\u0E2D\u0E4A\u0E30?!<p:normal> \u0E04\u0E37\u0E2D<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E04\u0E38\u0E13\u0E1F\u0E31\u0E07\u0E40\u0E1E\u0E25\u0E07\u0E42\u0E27\u0E04\u0E32\u0E25\u0E2D\u0E22\u0E14\u0E4C\u0E2B\u0E23\u0E2D<p:normal>
+        \u0E21\u0E35\u0E40\u0E1E\u0E25\u0E07\u0E2B\u0E23\u0E37\u0E2D\u0E19\u0E31\u0E01\u0E41\u0E15\u0E48\u0E07\u0E40\u0E1E\u0E25\u0E07\u0E04\u0E19\u0E44\u0E2B\u0E19\u0E17\u0E35\u0E48\u0E1F\u0E31\u0E07\u0E40\u0E1B\u0E47\u0E19\u0E1B\u0E23\u0E30\u0E08\u0E33\u0E44\u0E2B\u0E21<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "<em:default>\u0E40\u0E2D\u0E2D<p:normal> \u0E1B\u0E01\u0E15\u0E34\u0E01\u0E47\u0E1F\u0E31\u0E07
+        deci 38 \u0E1A\u0E49\u0E32\u0E07\u0E40\u0E1B\u0E47\u0E19\u0E1A\u0E32\u0E07\u0E04\u0E23\u0E31\u0E49\u0E07<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2D\u0E32<p:normal> \u0E40\u0E1E\u0E25\u0E07\u0E43\u0E2B\u0E21\u0E48\u0E17\u0E35\u0E48\u0E1E\u0E36\u0E48\u0E07\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E43\u0E0A\u0E48\u0E44\u0E14\u0E49\u0E40\u0E25\u0E22\u0E19\u0E30<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E44\u0E14\u0E49\u0E1F\u0E31\u0E07\u0E40\u0E1E\u0E25\u0E07\u0E02\u0E2D\u0E07\u2014<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 487, y: 199}
+    transitionNode: 1
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: 8e9b18a4-9a9b-4447-adf1-226c50ed4991
+    dialogue:
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u2014<p:normal>2 \u0E0A\u0E31\u0E48\u0E27\u0E42\u0E21\u0E07
+        \u0E1C\u0E48\u0E32\u0E19\u0E44\u0E1B<p:normal>\u2014"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E19\u0E30\u0E40\u0E1E\u0E25\u0E07\u0E19\u0E31\u0E49\u0E19\u0E19\u0E30\u0E04\u0E37\u0E2D
+        \u0E04\u0E25\u0E32\u0E2A\u0E2A\u0E34\u0E01<p:normal> \u0E15\u0E49\u0E2D\u0E07\u0E44\u0E1B\u0E25\u0E2D\u0E07\u0E1F\u0E31\u0E07\u0E14\u0E39<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "<em:happy>\u0E44\u0E14\u0E49\u0E22\u0E34\u0E19\u0E21\u0E32\u0E2D\u0E22\u0E39\u0E48\u0E27\u0E48\u0E32\u0E40\u0E02\u0E32\u0E1A\u0E2D\u0E01\u0E27\u0E48\u0E32\u0E14\u0E35<p:normal>
+        \u0E41\u0E15\u0E48\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E40\u0E04\u0E22\u0E44\u0E14\u0E49\u0E1F\u0E31\u0E07\u0E2D\u0E32\u0E08\u0E08\u0E30\u0E01\u0E25\u0E31\u0E1A\u0E44\u0E1B\u0E25\u0E2D\u0E07\u0E1F\u0E31\u0E07\u0E14\u0E39<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<sfx:microwaveEnd>\u0E15\u0E35\u0E14\u0E14<p:normal>
+        \u0E15\u0E35\u0E14<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E27\u0E48\u0E32\u0E40\u0E04\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E0B\u0E31\u0E01\u0E41\u0E2B\u0E49\u0E07\u0E08\u0E30\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E41\u0E25\u0E49\u0E27<p:normal>
+        \u0E1C\u0E21\u0E44\u0E1B\u0E40\u0E01\u0E47\u0E1A\u0E40\u0E2A\u0E37\u0E49\u0E2D\u0E1C\u0E49\u0E32\u0E40\u0E1B\u0E4A\u0E1B<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "<em:worry>\u0E40\u0E2D\u0E4A\u0E30<p:normal> \u0E1C\u0E48\u0E32\u0E19\u0E44\u0E1B\u0E19\u0E32\u0E19\u0E02\u0E19\u0E32\u0E14\u0E19\u0E31\u0E49\u0E19\u0E41\u0E25\u0E49\u0E27\u0E2B\u0E23\u0E2D<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E02\u0E2D\u0E1A\u0E04\u0E38\u0E13\u0E21\u0E32\u0E01\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>
+        \u0E17\u0E35\u0E48\u0E08\u0E48\u0E32\u0E22\u0E04\u0E48\u0E32\u0E0B\u0E31\u0E01\u0E1C\u0E49\u0E32\u0E43\u0E2B\u0E49<p:normal>
+        \u0E1E\u0E2D\u0E14\u0E35\u0E0A\u0E48\u0E27\u0E07\u0E19\u0E35\u0E49\u0E40\u0E07\u0E34\u0E19\u0E02\u0E31\u0E14\u0E2A\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "<em:happy>\u0E2D\u0E22\u0E48\u0E32\u0E04\u0E34\u0E14\u0E21\u0E32\u0E01\u0E40\u0E25\u0E22\u0E04\u0E48\u0E30<p:normal>
+        \u0E22\u0E31\u0E07\u0E44\u0E07\u0E21\u0E31\u0E19\u0E01\u0E47\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E27\u0E32\u0E21\u0E1C\u0E34\u0E14\u0E09\u0E31\u0E19\u0E14\u0E49\u0E27\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D\u0E04\u0E37\u0E2D<p:normal> \u0E16\u0E49\u0E32\u0E44\u0E21\u0E48\u0E23\u0E1A\u0E01\u0E27\u0E19<p:normal>
+        \u0E08\u0E30\u0E02\u0E2D\u0E41\u0E25\u0E01 lime \u0E44\u0E27\u0E49\u0E44\u0E14\u0E49\u0E44\u0E2B\u0E21\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2D\u0E48\u0E2D \u0E04\u0E23\u0E31\u0E1A<p:normal>
+        \u0E44\u0E21\u0E48\u0E23\u0E1A\u0E01\u0E27\u0E19\u0E2D\u0E22\u0E39\u0E48\u0E41\u0E25\u0E49\u0E27<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<bg:Sidewalk>\u0E40\u0E2E\u0E2D~<p:long> \u0E2A\u0E38\u0E14\u0E17\u0E49\u0E32\u0E22\u0E27\u0E31\u0E19\u0E19\u0E35\u0E49\u0E01\u0E47\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E04\u0E34\u0E14\u0E40\u0E25\u0E22<p:normal>
+        \u0E27\u0E48\u0E32\u0E08\u0E30\u0E17\u0E33\u0E22\u0E31\u0E07\u0E44\u0E07\u0E01\u0E31\u0E1A\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E2B\u0E19\u0E35\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E25\u0E49\u0E27\u0E15\u0E49\u0E2D\u0E07\u0E40\u0E2D\u0E32\u0E40\u0E07\u0E34\u0E19\u0E2A\u0E48\u0E27\u0E19\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E21\u0E32<p:normal>
+        \u0E20\u0E32\u0E22\u0E43\u0E19\u0E2A\u0E31\u0E1B\u0E14\u0E32\u0E2B\u0E4C\u0E2B\u0E19\u0E49\u0E32\u0E14\u0E49\u0E27\u0E22\u0E08\u0E30\u0E17\u0E33\u0E44\u0E07\u0E14\u0E35\u0E40\u0E23\u0E32<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E25\u0E49\u0E27\u0E1E\u0E48\u0E2D\u0E01\u0E31\u0E1A\u0E41\u0E21\u0E48\u0E08\u0E30\u0E44\u0E1B\u0E22\u0E37\u0E48\u0E21\u0E40\u0E07\u0E34\u0E19\u0E19\u0E2D\u0E01\u0E23\u0E30\u0E1A\u0E1A\u0E17\u0E33\u0E44\u0E21\u0E19\u0E30
+        <p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2B\u0E37\u0E2D?<p:normal> \u0E22\u0E37\u0E48\u0E21\u0E40\u0E07\u0E34\u0E19\u2026<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E16\u0E49\u0E32\u0E1C\u0E21\u0E44\u0E1B\u0E22\u0E37\u0E48\u0E21\u0E40\u0E07\u0E34\u0E19\u0E04\u0E19\u0E2D\u0E37\u0E48\u0E19\u0E21\u0E32\u0E41\u0E25\u0E49\u0E27\u0E08\u0E48\u0E32\u0E22\u0E04\u0E19\u0E1E\u0E27\u0E01\u0E19\u0E31\u0E49\u0E19\u0E44\u0E1B\u0E01\u0E48\u0E2D\u0E19\u0E25\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E15\u0E48\u0E40\u0E07\u0E34\u0E19\u0E40\u0E22\u0E2D\u0E30\u0E02\u0E19\u0E32\u0E14\u0E19\u0E31\u0E49\u0E19<p:normal>
+        \u0E43\u0E04\u0E23\u0E40\u0E02\u0E32\u0E08\u0E30\u0E43\u0E2B\u0E49\u0E22\u0E37\u0E48\u0E21<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E43\u0E0A\u0E49\u0E27\u0E48\u0E32\u0E1C\u0E21\u0E08\u0E30\u0E21\u0E35\u0E04\u0E19\u0E17\u0E35\u0E48\u0E2A\u0E19\u0E34\u0E17\u0E1E\u0E2D\u0E08\u0E30\u0E02\u0E2D\u0E15\u0E31\u0E07\u0E44\u0E14\u0E49\u0E14\u0E49\u0E27\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2A\u0E38\u0E14\u0E17\u0E49\u0E32\u0E22\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07<p:normal>
+        \u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E17\u0E35\u0E48\u0E2B\u0E32\u0E07\u0E32\u0E19\u0E17\u0E33\u0E2B\u0E23\u0E2D<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<bg:Apartment>-<p:normal>\u0E2B\u0E19\u0E36\u0E48\u0E07\u0E27\u0E31\u0E19\u0E1C\u0E48\u0E32\u0E19\u0E44\u0E1B<p:normal>-<add:Day:2>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E07\u0E32\u0E19\u0E2A\u0E48\u0E07\u0E02\u0E2D\u0E07\u0E2B\u0E23\u0E2D<p:normal>
+        \u0E2A\u0E38\u0E14\u0E17\u0E49\u0E32\u0E22\u0E01\u0E47\u0E04\u0E07\u0E44\u0E14\u0E49\u0E41\u0E04\u0E48\u0E07\u0E32\u0E19\u0E41\u0E1A\u0E1A\u0E19\u0E35\u0E49\u0E25\u0E30\u0E19\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E44\u0E2B\u0E19\u0E14\u0E39\u0E2A\u0E34<p:normal>
+        \u0E44\u0E1B\u0E23\u0E31\u0E1A\u0E2D\u0E32\u0E2B\u0E32\u0E23\u0E41\u0E25\u0E49\u0E27\u0E01\u0E47\u0E44\u0E1B\u0E2A\u0E48\u0E07\u0E17\u0E35\u0E48\u0E17\u0E35\u0E48\u0E2D\u0E22\u0E39\u0E48\u0E19\u0E35\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2B\u0E37\u0E2D?!<p:normal> \u0E17\u0E35\u0E48\u0E2D\u0E22\u0E39\u0E48\u0E19\u0E35\u0E49\u0E21\u0E31\u0E19<p:normal>
+        \u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19!<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<bg:Sidewalk>~<p:normal>\u0E44\u0E1B\u0E23\u0E31\u0E1A\u0E2D\u0E32\u0E2B\u0E32\u0E23<p:normal>
+        \u0E01\u0E23\u0E38\u0E13\u0E32\u0E23\u0E2D\u0E2A\u0E31\u0E01\u0E04\u0E23\u0E39\u0E48<p:normal>~"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<bg:CorridorApartment>\u0E40\u0E1B\u0E47\u0E19\u0E17\u0E35\u0E48\u0E2D\u0E1E\u0E32\u0E23\u0E4C\u0E17\u0E40\u0E21\u0E49\u0E19\u0E17\u0E4C\u0E02\u0E2D\u0E07\u0E40\u0E23\u0E32\u0E08\u0E23\u0E34\u0E07\u0E14\u0E49\u0E27\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E1E\u0E2D\u0E2A\u0E48\u0E07\u0E2D\u0E31\u0E19\u0E19\u0E35\u0E49\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E01\u0E47\u0E2B\u0E21\u0E14\u0E07\u0E32\u0E19\u0E02\u0E2D\u0E07\u0E27\u0E31\u0E19\u0E19\u0E35\u0E49<p:normal>
+        \u0E42\u0E2D\u0E40\u0E04\u0E21\u0E32\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E08\u0E1A\u0E01\u0E31\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<sfx:doorbell>\u0E15\u0E34\u0E4A\u0E07\u0E15\u0E48\u0E2D\u0E07<p:normal>
+        \u0E15\u0E34\u0E49\u0E07\u0E15\u0E48\u0E2D\u0E07<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E02\u0E2D\u0E07\u0E21\u0E32\u0E2A\u0E48\u0E07\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:worry>\u0E04\u0E48\u0E30<p:normal> \u0E08\u0E30\u0E2D\u0E2D\u0E01\u0E44\u0E1B\u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E19\u0E35\u0E49<p:normal>
+        \u0E23\u0E2D\u0E2A\u0E31\u0E01\u0E04\u0E23\u0E39\u0E48\u0E19\u0E30\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<sfx:openDoor>\u0E2D\u0E48\u0E30<p:normal><em:surprised>
+        \u0E04<p:tiny>\u2014\u0E04\u0E38\u0E13\u0E04\u0E37\u0E2D\u0E04\u0E19\u0E40\u0E21\u0E37\u0E48\u0E2D\u0E27\u0E31\u0E19\u0E01\u0E48\u0E2D\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E04\u0E23\u0E31\u0E1A<p:normal> \u0E0A\u0E48\u0E27\u0E22\u0E15\u0E23\u0E27\u0E08\u0E40\u0E0A\u0E47\u0E04\u0E2A\u0E34\u0E19\u0E04\u0E49\u0E32\u0E43\u0E2B\u0E49\u0E04\u0E23\u0E1A\u0E16\u0E49\u0E27\u0E19\u0E14\u0E49\u0E27\u0E22\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:default>\u0E2D\u0E48\u0E32<p:normal> \u0E04\u0E48\u0E30<p:normal><add:Money:200>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E07\u0E31\u0E49\u0E19\u0E1C\u0E21<p:normal> \u0E02\u0E2D\u0E16\u0E48\u0E32\u0E22\u0E2B\u0E25\u0E31\u0E01\u0E10\u0E32\u0E19\u0E01\u0E32\u0E23\u0E2A\u0E48\u0E07\u0E2A\u0E34\u0E19\u0E04\u0E49\u0E32\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:surprised>\u0E0A<p:short>\u2014\u0E40\u0E0A\u0E34\u0E0D\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<sfx:cameraShutter>\u0E41\u0E0A\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E42\u0E2D\u0E40\u0E04\u0E04\u0E23\u0E31\u0E1A\u0E40\u0E23\u0E35\u0E22\u0E1A\u0E23\u0E49\u0E2D\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E41\u0E0A\u0E30 \u0E41\u0E0A\u0E30<sfx:cameraShutter><p:normal><sfx:cameraShutter>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:default>\u0E2B\u0E37\u0E2D<p:normal> \u0E15\u0E49\u0E2D\u0E07\u0E16\u0E48\u0E32\u0E22\u0E40\u0E1E\u0E34\u0E48\u0E21\u0E2B\u0E23\u0E2D\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E15\u0E23\u0E30\u0E01\u0E35\u0E49\u0E19\u0E35\u0E49\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E49\u0E1C\u0E21<p:normal>
+        \u0E21\u0E35\u0E04\u0E19\u0E2D\u0E37\u0E48\u0E19\u0E17\u0E35\u0E48\u0E01\u0E14\u0E16\u0E48\u0E32\u0E22\u0E20\u0E32\u0E1E<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E1E\u0E2D\u0E04\u0E38\u0E13\u0E2B\u0E31\u0E19\u0E44\u0E1B\u0E14\u0E49\u0E32\u0E19\u0E2B\u0E25\u0E31\u0E07<p:normal>\u0E01\u0E47\u0E40\u0E2B\u0E47\u0E19\u0E40\u0E07\u0E32\u0E02\u0E2D\u0E07\u0E1C\u0E39\u0E49\u0E0A\u0E32\u0E22\u0E2B\u0E25\u0E1A\u0E2D\u0E22\u0E39\u0E48\u0E2B\u0E25\u0E31\u0E07\u0E15\u0E49\u0E19\u0E44\u0E21\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E43\u0E04\u0E23\u0E2D\u0E22\u0E39\u0E48\u0E15\u0E23\u0E07\u0E19\u0E31\u0E49\u0E19\u0E19\u0E30!!<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E19\u0E48\u0E32\u0E2A\u0E07\u0E2A\u0E31\u0E22"
+      <Content>k__BackingField: ?!<p:normal><sfx:running>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E2B\u0E25\u0E31\u0E07\u0E08\u0E32\u0E01\u0E44\u0E14\u0E49\u0E22\u0E34\u0E19\u0E04\u0E38\u0E13\u0E40\u0E23\u0E35\u0E22\u0E01<p:normal>
+        \u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E0A\u0E32\u0E22\u0E04\u0E19\u0E19\u0E31\u0E49\u0E19\u0E08\u0E30\u0E23\u0E35\u0E1A\u0E27\u0E34\u0E48\u0E07\u0E2B\u0E19\u0E35\u0E44\u0E1B<p:normal>
+        \u0E01\u0E48\u0E2D\u0E19\u0E17\u0E35\u0E48\u0E04\u0E38\u0E13\u0E08\u0E30\u0E44\u0E14\u0E49\u0E40\u0E2B\u0E47\u0E19\u0E2B\u0E19\u0E49\u0E32\u0E40\u0E02\u0E32<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:fearful>\u0E44\u0E21\u0E48\u0E08\u0E23\u0E34\u0E07<p:normal>
+        \u0E2D\u0E35\u0E01\u0E41\u0E25\u0E49\u0E27<p:normal> \u0E40\u0E01\u0E34\u0E14\u0E02\u0E36\u0E49\u0E19\u0E2D\u0E35\u0E01\u0E41\u0E25\u0E49\u0E27<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D<p:normal> \u0E04\u0E38\u0E13<p:tiny>\u0E40\u0E1B\u0E47\u0E19\u0E2D\u0E30\u0E44\u0E23\u0E44\u0E2B\u0E21\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "(\u0E16\u0E36\u0E07\u0E08\u0E30\u0E16\u0E32\u0E21\u0E44\u0E1B\u0E41\u0E1A\u0E1A\u0E19\u0E31\u0E49\u0E19<p:normal>\u0E41\u0E15\u0E48\u0E04\u0E38\u0E13\u0E44\u0E14\u0E49\u0E42\u0E14\u0E22\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E44\u0E14\u0E49\u0E22\u0E34\u0E19\u0E04\u0E33\u0E15\u0E2D\u0E1A\u0E40\u0E25\u0E22)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "(\u0E16\u0E36\u0E07\u0E08\u0E30\u0E16\u0E32\u0E21\u0E44\u0E1B\u0E41\u0E1A\u0E1A\u0E19\u0E31\u0E49\u0E19<p:normal>\u0E41\u0E15\u0E48\u0E04\u0E38\u0E13\u0E44\u0E14\u0E49\u0E42\u0E14\u0E22\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E15\u0E49\u0E2D\u0E07\u0E44\u0E14\u0E49\u0E22\u0E34\u0E19\u0E04\u0E33\u0E15\u0E2D\u0E1A\u0E40\u0E25\u0E22)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "(\u0E40\u0E18\u0E2D\u0E17\u0E35\u0E48\u0E2D\u0E22\u0E39\u0E48\u0E02\u0E49\u0E32\u0E07\u0E2B\u0E19\u0E49\u0E32\u0E02\u0E2D\u0E07\u0E1C\u0E21\u0E15\u0E31\u0E27\u0E2A\u0E31\u0E19
+        \u0E41\u0E25\u0E30\u0E2B\u0E19\u0E49\u0E32\u0E0B\u0E35\u0E14\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E40\u0E2B\u0E47\u0E19\u0E44\u0E14\u0E49\u0E0A\u0E31\u0E14
+        <p:normal>\u0E41\u0E25\u0E49\u0E27\u0E22\u0E31\u0E07\u0E14\u0E39\u0E21\u0E35\u0E2D\u0E32\u0E01\u0E32\u0E23\u0E2B\u0E32\u0E22\u0E43\u0E08\u0E23\u0E38\u0E19\u0E41\u0E23\u0E07)"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "(\u0E41\u0E25\u0E49\u0E27\u0E17\u0E35\u0E48\u0E1E\u0E39\u0E14\u0E27\u0E48\u0E32<p:normal>
+        \"\u0E2D\u0E35\u0E01\u0E41\u0E25\u0E49\u0E27\" <p:normal>\u0E04\u0E07\u0E41\u0E1B\u0E25\u0E27\u0E48\u0E32
+        \u0E19\u0E35\u0E49\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E04\u0E23\u0E31\u0E49\u0E07\u0E41\u0E23\u0E01)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 735, y: 199}
+    transitionNode: 1
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: afce285e-7b13-41c2-9f8d-816fd835937e
+    dialogue:
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E04\u0E38\u0E13\u0E08\u0E30\u0E17\u0E33\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E44\u0E23\u0E14\u0E35<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 970, y: 200}
+    transitionNode: 0
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: 7859999a-0222-4bd6-9ac5-6ead428a0c0e
+    dialogue:
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E04\u0E38\u0E13\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19\u0E43\u0E08\u0E1E\u0E32\u0E40\u0E18\u0E2D\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E43\u0E19\u0E2B\u0E49\u0E2D\u0E07\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E01\u0E48\u0E2D\u0E19<p:normal><sfx:closeDoor><bg:Apartment>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E2D\u0E2D<p:normal> \u0E04\u0E37\u0E2D\u0E2D\u0E22\u0E32\u0E01\u0E44\u0E14\u0E49\u0E19\u0E49\u0E33\u0E2B\u0E23\u0E37\u0E2D\u0E2D\u0E30\u0E44\u0E23\u0E44\u0E2B\u0E21<p:normal>
+        \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E08\u0E30\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E14\u0E35\u0E02\u0E36\u0E49\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:annoyed>\u0E19<p:normal>\u2014\u0E19\u0E49\u0E33\u0E44\u0E14\u0E49<p:normal>
+        \u0E01\u0E47\u0E14\u0E35<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E14\u0E35\u0E4B\u0E22\u0E27\u0E44\u0E1B\u0E40\u0E2D\u0E32\u0E21\u0E32\u0E43\u0E2B\u0E49<p:normal>
+        \u0E23\u0E2D\u0E2D\u0E22\u0E39\u0E48\u0E15\u0E23\u0E07\u0E19\u0E35\u0E49\u0E01\u0E48\u0E2D\u0E19\u0E19\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E04\u0E38\u0E13\u0E40\u0E14\u0E34\u0E19\u0E44\u0E1B\u0E2B\u0E22\u0E34\u0E1A\u0E19\u0E49\u0E33\u0E17\u0E35\u0E48\u0E2D\u0E22\u0E39\u0E48\u0E43\u0E19\u0E15\u0E39\u0E49\u0E40\u0E22\u0E47\u0E19\u0E21\u0E32\u0E40\u0E17\u0E43\u0E19\u0E41\u0E01\u0E49\u0E27<p:normal>
+        \u0E41\u0E25\u0E49\u0E27\u0E40\u0E2D\u0E32\u0E44\u0E1B\u0E43\u0E2B\u0E49\u0E40\u0E18\u0E2D<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:worry>\u0E40\u0E2E\u0E2D~<p:long > <em:default>\u0E02\u0E2D\u0E1A\u0E04\u0E38\u0E13\u0E21\u0E32\u0E01\u0E04\u0E48\u0E30<p:normal>
+        \u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E14\u0E35\u0E02\u0E36\u0E49\u0E19\u0E41\u0E25\u0E49\u0E27<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E16\u0E49\u0E32\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E19\u0E31\u0E49\u0E19\u0E01\u0E47\u0E42\u0E25\u0E48\u0E07\u0E2D\u0E01\u0E44\u0E1B<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:worry>\u0E04\u0E37\u0E2D\u0E27\u0E48\u0E32\u2026<p:normal>
+        \u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E19\u0E35\u0E49<p:normal> \u0E41\u0E1A\u0E1A\u0E27\u0E48\u0E32\u2026<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E16\u0E49\u0E32\u0E44\u0E21\u0E48\u0E2D\u0E22\u0E32\u0E01\u0E1E\u0E39\u0E14\u0E01\u0E47\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E23<p:normal>
+        \u0E1C\u0E21\u0E40\u0E02\u0E49\u0E32\u0E43\u0E08<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "\u0E04\u0E48\u0E30\u2026<p:normal> \u0E41\u0E15\u0E48\u0E09\u0E31\u0E19\u0E04\u0E34\u0E14\u0E27\u0E48\u0E32\u0E09\u0E31\u0E19\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E23\u0E04\u0E48\u0E30<p:normal>
+        \u0E40\u0E1E\u0E23\u0E32\u0E30\u0E07\u0E31\u0E49\u0E19\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22\u0E1F\u0E31\u0E07\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E02\u0E2D\u0E07\u0E09\u0E31\u0E19\u0E2B\u0E19\u0E48\u0E2D\u0E22\u0E44\u0E14\u0E49\u0E44\u0E2B\u0E21\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E44\u0E14\u0E49\u0E2A\u0E34<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E40\u0E18\u0E2D\u0E40\u0E25\u0E48\u0E32\u0E27\u0E48\u0E32\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E07\u0E32\u0E19\u0E17\u0E35\u0E48\u0E40\u0E18\u0E2D\u0E17\u0E33<p:normal>
+        \u0E08\u0E36\u0E07\u0E17\u0E33\u0E43\u0E2B\u0E49\u0E1A\u0E32\u0E07\u0E17\u0E35\u0E21\u0E35\u0E04\u0E19\u0E17\u0E35\u0E48\u0E44\u0E21\u0E48\u0E14\u0E35
+        \u0E21\u0E32\u0E15\u0E32\u0E21\u0E2A\u0E15\u0E47\u0E2D\u0E01\u0E40\u0E01\u0E2D\u0E23\u0E4C<p:normal>
+        \u0E41\u0E25\u0E30\u0E14\u0E35\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E04\u0E23\u0E31\u0E49\u0E07\u0E17\u0E35\u0E48\u0E41\u0E25\u0E49\u0E27\u0E16\u0E36\u0E07\u0E02\u0E19\u0E32\u0E14\u0E1E\u0E22\u0E32\u0E22\u0E32\u0E21\u0E17\u0E35\u0E48\u0E08\u0E30\u0E25\u0E32\u0E01\u0E40\u0E18\u0E2D\u0E44\u0E1B\u0E01\u0E31\u0E1A\u0E40\u0E02\u0E32<p:normal>
+        \u0E41\u0E15\u0E48\u0E04\u0E19\u0E17\u0E35\u0E48\u0E2D\u0E22\u0E39\u0E48\u0E43\u0E01\u0E25\u0E49\u0E46
+        \u0E40\u0E2B\u0E47\u0E19\u0E08\u0E36\u0E07\u0E41\u0E08\u0E49\u0E07\u0E15\u0E33\u0E23\u0E27\u0E08\u0E41\u0E25\u0E30\u0E21\u0E32\u0E0A\u0E48\u0E27\u0E22\u0E44\u0E27\u0E49\u0E01\u0E48\u0E2D\u0E19\u0E08\u0E30\u0E40\u0E01\u0E34\u0E14\u0E2D\u0E30\u0E44\u0E23\u0E02\u0E36\u0E49\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E41\u0E15\u0E48\u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E15\u0E31\u0E49\u0E07\u0E41\u0E15\u0E48\u0E19\u0E31\u0E49\u0E19<p:normal>
+        \u0E40\u0E18\u0E2D\u0E08\u0E36\u0E07\u0E2B\u0E25\u0E35\u0E01\u0E40\u0E25\u0E35\u0E49\u0E22\u0E07\u0E1C\u0E39\u0E49\u0E04\u0E19\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E17\u0E35\u0E48\u0E40\u0E01\u0E34\u0E14\u0E02\u0E36\u0E49\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E04\u0E07\u0E08\u0E30\u0E25\u0E33\u0E1A\u0E32\u0E01\u0E19\u0E48\u0E32\u0E14\u0E39\u0E2A\u0E34\u0E19\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:angry>\u0E44\u0E14\u0E49\u0E42\u0E1B\u0E23\u0E14\u0E2D\u0E22\u0E48\u0E32\u0E17\u0E33\u0E15\u0E31\u0E27\u0E40\u0E2B\u0E47\u0E19\u0E43\u0E08\u0E09\u0E31\u0E19\u0E04\u0E48\u0E30
+        <p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E42\u0E17\u0E29\u0E17\u0E35<p:normal> \u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E15\u0E31\u0E49\u0E07\u0E43\u0E08\u0E08\u0E30\u0E40\u0E2A\u0E35\u0E22\u0E21\u0E32\u0E23\u0E22\u0E32\u0E17<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:happy>\u0E23\u0E31\u0E1A\u0E04\u0E33\u0E02\u0E2D\u0E42\u0E17\u0E29\u0E44\u0E27\u0E49\u0E41\u0E25\u0E49\u0E27\u0E04\u0E48\u0E30
+        <p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:worry>\u0E41\u0E15\u0E48\u0E09\u0E31\u0E19\u0E21\u0E35\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E17\u0E35\u0E48\u0E2D\u0E22\u0E32\u0E01\u0E08\u0E30\u0E02\u0E2D\u0E23\u0E49\u0E2D\u0E07\u0E04\u0E38\u0E13\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E17\u0E35\u0E48\u0E08\u0E30\u0E02\u0E2D\u0E23\u0E49\u0E2D\u0E07?<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:default>\u0E44\u0E14\u0E49\u0E42\u0E1B\u0E23\u0E14\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E1A\u0E2D\u0E14\u0E35\u0E49\u0E01\u0E32\u0E23\u0E4C\u0E14\u0E43\u0E2B\u0E49\u0E09\u0E31\u0E19\u0E08\u0E19\u0E01\u0E27\u0E48\u0E32\u0E04\u0E19\u0E17\u0E35\u0E48\u0E15\u0E32\u0E21\u0E2A\u0E30\u0E01\u0E14\u0E23\u0E2D\u0E22\u0E08\u0E30\u0E16\u0E39\u0E01\u0E08\u0E31\u0E1A\u0E2B\u0E23\u0E2D\u0E22\u0E2D\u0E21\u0E41\u0E1E\u0E49\u0E44\u0E1B\u0E40\u0E2D\u0E07\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E43\u0E2B\u0E49\u0E0A\u0E48\u0E27\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E1A\u0E2D\u0E14\u0E35\u0E49\u0E01\u0E32\u0E23\u0E4C\u0E14\u2026<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:worry>\u0E09\u0E31\u0E19\u0E23\u0E39\u0E49\u0E04\u0E48\u0E30\u0E27\u0E48\u0E32\u0E21\u0E31\u0E19\u0E1F\u0E31\u0E07\u0E14\u0E39\u0E44\u0E23\u0E49\u0E40\u0E2B\u0E15\u0E38\u0E1C\u0E21<p:normal>
+        \u0E17\u0E35\u0E48\u0E08\u0E30\u0E02\u0E2D\u0E04\u0E33\u0E02\u0E2D\u0E43\u0E2B\u0E0D\u0E48\u0E02\u0E19\u0E32\u0E14\u0E19\u0E35\u0E49\u0E01\u0E31\u0E1A\u0E04\u0E19\u0E17\u0E35\u0E48\u0E1E\u0E36\u0E48\u0E07\u0E40\u0E08\u0E2D\u0E01\u0E31\u0E19\u0E44\u0E21\u0E48\u0E19\u0E32\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<em:angry>\u0E41\u0E15\u0E48\u0E09\u0E31\u0E19\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E44\u0E14\u0E49\u0E04\u0E48\u0E30\u0E27\u0E48\u0E32\u0E15\u0E49\u0E2D\u0E07\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E38\u0E13\u0E40\u0E17\u0E48\u0E32\u0E19\u0E31\u0E49\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "\u0E02\u0E2D\u0E16\u0E32\u0E21\u0E44\u0E14\u0E49\u0E44\u0E2B\u0E21<p:normal>
+        \u0E27\u0E48\u0E32\u0E17\u0E33\u0E15\u0E49\u0E2D\u0E07\u0E40\u0E1B\u0E47\u0E19\u0E1C\u0E21<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2A\u0E31\u0E0D\u0E0A\u0E32\u0E15\u0E0D\u0E32\u0E13?<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E42\u0E17\u0E29\u0E17\u0E35<p:normal> \u0E41\u0E15\u0E48\u0E0A\u0E48\u0E27\u0E07\u0E19\u0E35\u0E49\u0E1C\u0E21\u0E21\u0E35\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E19\u0E34\u0E14\u0E2B\u0E19\u0E48\u0E2D\u0E22\u0E40\u0E25\u0E22\u0E15\u0E49\u0E2D\u0E07\u0E23\u0E35\u0E1A\u0E2B\u0E32\u0E40\u0E07\u0E34\u0E19<p:normal>
+        \u0E40\u0E1E\u0E23\u0E32\u0E30\u0E07\u0E31\u0E49\u0E19\u0E1C\u0E21\u0E04\u0E07\u0E44\u0E21\u0E48\u0E21\u0E35\u0E40\u0E27\u0E25\u0E32\u2014<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:default>\u0E07\u0E31\u0E49\u0E19\u0E09\u0E31\u0E19\u0E08\u0E30\u0E43\u0E2B\u0E49\u0E22\u0E37\u0E48\u0E21\u0E40\u0E07\u0E34\u0E19\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E15\u0E48\u0E27\u0E48\u0E32<p:normal>\u2026<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "\u0E40\u0E17\u0E48\u0E32\u0E44\u0E2B\u0E23\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "(\u0E17\u0E33\u0E44\u0E07\u0E14\u0E35<p:normal>
+        \u0E25\u0E2D\u0E07\u0E1A\u0E2D\u0E01\u0E08\u0E33\u0E19\u0E27\u0E19\u0E17\u0E35\u0E48\u0E2A\u0E39\u0E07\u0E46
+        \u0E44\u0E1B\u0E01\u0E48\u0E2D\u0E19<p:normal>\u0E40\u0E18\u0E2D\u0E08\u0E30\u0E44\u0E14\u0E49\u0E22\u0E2D\u0E21\u0E41\u0E1E\u0E49)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "100,000 \u0E1A\u0E32\u0E17<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "\u0E23\u0E31\u0E1A\u0E17\u0E23\u0E32\u0E1A\u0E04\u0E48\u0E30<p:normal>
+        \u0E02\u0E2D\u0E1A\u0E31\u0E0D\u0E0A\u0E35\u0E18\u0E19\u0E32\u0E04\u0E32\u0E23\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E1C\u0E21\u0E1A\u0E2D\u0E01\u0E08\u0E33\u0E19\u0E27\u0E19\u0E40\u0E07\u0E34\u0E19\u0E21\u0E31\u0E19\u0E40\u0E22\u0E2D\u0E30\u0E21\u0E32\u0E01\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E07\u0E31\u0E49\u0E19<p:normal>\u2014\u0E2B\u0E48\u0E30?!<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "\u0E09\u0E31\u0E19\u0E08\u0E30\u0E43\u0E2B\u0E49\u0E22\u0E37\u0E48\u0E21\u0E04\u0E48\u0E30<p:long>
+        100,000 \u0E1A\u0E32\u0E17<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "\u0E42\u0E2D\u0E19\u0E40\u0E2A\u0E23\u0E47\u0E08\u0E41\u0E25\u0E49\u0E27\u0E04\u0E48\u0E30<p:normal><add:Money:100000>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "100,000 \u0E1A\u0E32\u0E17\u0E08\u0E23\u0E34\u0E07\u0E46
+        \u0E14\u0E49\u0E27\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:happy>\u0E16\u0E49\u0E32\u0E07\u0E31\u0E49\u0E19\u0E40\u0E1B\u0E47\u0E19\u0E02\u0E2D\u0E15\u0E01\u0E25\u0E07\u0E01\u0E31\u0E19\u0E19\u0E30\u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<sfx:openDoor>\u0E40\u0E2D\u0E2D<p:normal>\u2026<p:normal>\u0E04\u0E23\u0E31\u0E1A<p:normal><sfx:closeDoor><bg:CorridorApartment>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E17\u0E38\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E40\u0E01\u0E34\u0E14\u0E02\u0E36\u0E49\u0E19\u0E40\u0E23\u0E47\u0E27\u0E21\u0E32\u0E01<p:normal>
+        \u0E19\u0E35\u0E49\u0E21\u0E31\u0E19\u0E40\u0E01\u0E34\u0E14\u0E2D\u0E30\u0E44\u0E23\u0E02\u0E36\u0E49\u0E19\u0E01\u0E31\u0E19\u0E41\u0E19\u0E48\u0E40\u0E19\u0E35\u0E48\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<bg:Apartment>-<p:normal>\u0E2B\u0E25\u0E32\u0E22\u0E27\u0E31\u0E19\u0E15\u0E48\u0E2D\u0E21\u0E32<p:normal>-<add:Money:1800><add:Day:4>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "<bg:CorridorApartment><sfx:openDoor>\u0E09\u0E31\u0E19\u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E41\u0E25\u0E49\u0E27\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E19\u0E49\u0E2D\u0E22\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07\u0E08\u0E48\u0E32\u0E22\u0E44\u0E14\u0E49\u0E2A\u0E31\u0E01<p:normal>
+        100,000<p:normal> \u0E41\u0E23\u0E01\u0E43\u0E0A\u0E48\u0E44\u0E2B\u0E21\u0E44\u0E2D\u0E2B\u0E19\u0E39<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E19\u0E35\u0E49\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E43\u0E0A\u0E49\u0E44\u0E14\u0E49\u0E2B\u0E19\u0E34<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E42\u0E2D\u0E40\u0E04<p:normal> \u0E07\u0E31\u0E49\u0E19\u0E08\u0E30\u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E43\u0E2B\u0E0D\u0E48<p:normal>
+        \u0E04\u0E23\u0E31\u0E49\u0E07\u0E2B\u0E19\u0E49\u0E32\u0E41\u0E01\u0E15\u0E49\u0E2D\u0E07\u0E08\u0E48\u0E32\u0E22\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E19\u0E49\u0E2D\u0E22
+        200,000 \u0E19\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E04\u0E23\u0E31\u0E1A<sfx:closeDoor><p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E23\u0E2D\u0E14\u0E2B\u0E27\u0E38\u0E14\u0E2B\u0E27\u0E34\u0E14<p:normal>
+        \u0E41\u0E15\u0E48\u0E08\u0E30\u0E44\u0E1B\u0E2B\u0E32\u0E40\u0E07\u0E34\u0E19
+        200,000 \u0E21\u0E32\u0E08\u0E32\u0E01\u0E44\u0E2B\u0E19<p:normal>\u0E20\u0E32\u0E22\u0E43\u0E19
+        1 \u0E2A\u0E31\u0E1B\u0E14\u0E32\u0E2B\u0E4C"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E04\u0E23\u0E31\u0E49\u0E07\u0E19\u0E35\u0E49\u0E40\u0E23\u0E32\u0E23\u0E2D\u0E14\u0E21\u0E32\u0E44\u0E14\u0E49\u0E40\u0E1E\u0E23\u0E32\u0E30\u0E40\u0E07\u0E34\u0E19\u0E17\u0E35\u0E48\u0E22\u0E37\u0E48\u0E21\u0E21\u0E32<p:normal>
+        \u0E41\u0E15\u0E48\u0E04\u0E23\u0E31\u0E49\u0E07\u0E15\u0E48\u0E2D\u0E44\u0E1B\u0E08\u0E30\u0E40\u0E2D\u0E32\u0E22\u0E31\u0E07\u0E44\u0E07\u0E2B\u0E25\u0E30\u0E40\u0E23\u0E32<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "!?<p:normal> \u0E22\u0E37\u0E48\u0E21\u0E40\u0E07\u0E34\u0E19<p:normal>
+        \u0E16\u0E49\u0E32\u0E40\u0E23\u0E32\u0E17\u0E33\u0E41\u0E1A\u0E1A\u0E19\u0E31\u0E49\u0E19\u0E44\u0E14\u0E49\u0E2D\u0E35\u0E01<p:normal>
+        \u0E2D\u0E32\u0E08\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E1B\u0E44\u0E14\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: ~<p:normal>END OF DEMO<p:normal>~<set:Money:0><set:Day:1>
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 1675, y: 283}
+    transitionNode: 1
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  - guid: 885dce86-583a-4103-9cf2-ae0a22d1ff46
+    dialogue:
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E04\u0E38\u0E13\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19\u0E43\u0E08\u0E27\u0E48\u0E32<p:normal>
+        \u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E19\u0E35\u0E49\u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E43\u0E0A\u0E48\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E17\u0E35\u0E48\u0E04\u0E38\u0E13\u0E04\u0E27\u0E23\u0E40\u0E02\u0E49\u0E32\u0E44\u0E1B\u0E40\u0E01\u0E35\u0E48\u0E22\u0E27\u0E02\u0E49\u0E2D\u0E07<p:normal>
+        \u0E41\u0E25\u0E30\u0E04\u0E38\u0E13\u0E01\u0E47\u0E22\u0E31\u0E07\u0E21\u0E35\u0E1B\u0E31\u0E0D\u0E2B\u0E32\u0E40\u0E23\u0E37\u0E48\u0E2D\u0E07\u0E2B\u0E19\u0E35\u0E49\u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13<p:normal>
+        \u0E01\u0E48\u0E2D\u0E19\u0E17\u0E35\u0E48\u0E08\u0E30\u0E0A\u0E48\u0E27\u0E22\u0E04\u0E19\u0E2D\u0E37\u0E48\u0E19\u0E04\u0E38\u0E13\u0E15\u0E31\u0E14\u0E2A\u0E34\u0E19\u0E43\u0E08\u0E27\u0E48\u0E32\u0E15\u0E31\u0E27\u0E04\u0E38\u0E13\u0E40\u0E2D\u0E07\u0E04\u0E27\u0E23\u0E15\u0E49\u0E2D\u0E07\u0E23\u0E2D\u0E14\u0E43\u0E2B\u0E49\u0E44\u0E14\u0E49\u0E01\u0E48\u0E2D\u0E19<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E16\u0E49\u0E32\u0E07\u0E31\u0E49\u0E19\u0E1C\u0E21\u0E44\u0E1B\u0E01\u0E48\u0E2D\u0E19\u0E19\u0E30\u0E04\u0E23\u0E31\u0E1A<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13\u0E04\u0E19\u0E02\u0E49\u0E32\u0E07\u0E1A\u0E49\u0E32\u0E19"
+      <Content>k__BackingField: "<em:fearful>\u0E2D\u0E48\u0E30<p:normal>.<p:normal>.<p:normal>.<p:normal>
+        \u0E04\u0E48\u0E30<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "(\u0E14\u0E49\u0E27\u0E22\u0E15\u0E31\u0E27\u0E02\u0E2D\u0E07\u0E40\u0E18\u0E2D\u0E17\u0E35\u0E48\u0E22\u0E31\u0E07\u0E04\u0E07\u0E2A\u0E31\u0E48\u0E19\u0E04\u0E25\u0E2D\u0E19\u0E2D\u0E22\u0E39\u0E48<p:normal>
+        \u0E1C\u0E21\u0E04\u0E48\u0E2D\u0E22\u0E46 \u0E40\u0E14\u0E34\u0E19\u0E2D\u0E2D\u0E01\u0E21\u0E32\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E40\u0E07\u0E35\u0E22\u0E1A\u0E46<p:normal>
+        \u0E17\u0E34\u0E49\u0E07\u0E40\u0E23\u0E37\u0E2D\u0E19\u0E23\u0E48\u0E32\u0E07\u0E17\u0E35\u0E48\u0E14\u0E39\u0E40\u0E2B\u0E21\u0E37\u0E2D\u0E19\u0E08\u0E30\u0E41\u0E15\u0E01\u0E2B\u0E31\u0E01\u0E15\u0E2D\u0E19\u0E44\u0E2B\u0E19\u0E01\u0E47\u0E44\u0E14\u0E49\u0E44\u0E27\u0E49\u0E02\u0E49\u0E32\u0E07\u0E2B\u0E25\u0E31\u0E07)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "(\u0E1C\u0E21\u0E21\u0E35\u0E04\u0E27\u0E32\u0E21\u0E23\u0E39\u0E49\u0E2A\u0E36\u0E01\u0E27\u0E48\u0E32\u0E19\u0E35\u0E49\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E04\u0E23\u0E31\u0E49\u0E07\u0E2A\u0E38\u0E14\u0E17\u0E49\u0E32\u0E22<p:normal>
+        \u0E17\u0E35\u0E48\u0E1C\u0E21\u0E08\u0E30\u0E44\u0E14\u0E49\u0E40\u0E08\u0E2D\u0E01\u0E31\u0E1A\u0E40\u0E18\u0E2D)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "(\u0E16\u0E36\u0E07\u0E2B\u0E22\u0E31\u0E07\u0E07\u0E31\u0E49\u0E19\u0E01\u0E47\u0E15\u0E32\u0E21<p:normal>
+        \u0E21\u0E31\u0E19\u0E44\u0E21\u0E48\u0E40\u0E1B\u0E47\u0E19\u0E44\u0E23<p:normal>
+        \u0E1C\u0E21\u0E42\u0E2D\u0E40\u0E04)<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "<bg:Apartment>-<p:normal>\u0E2B\u0E25\u0E32\u0E22\u0E27\u0E31\u0E19\u0E15\u0E48\u0E2D\u0E21\u0E32<p:normal>-<add:Money:2800><add:Day:4>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "<sfx:openDoor>\u0E09\u0E31\u0E19\u0E01\u0E25\u0E31\u0E1A\u0E21\u0E32\u0E41\u0E25\u0E49\u0E27<p:normal>\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E19\u0E49\u0E2D\u0E22\u0E01\u0E47\u0E15\u0E49\u0E2D\u0E07\u0E08\u0E48\u0E32\u0E22\u0E44\u0E14\u0E49\u0E2A\u0E31\u0E01
+        100,000 \u0E41\u0E23\u0E01\u0E43\u0E0A\u0E48\u0E44\u0E2B\u0E21\u0E44\u0E2D\u0E2B\u0E19\u0E39<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "<bg:CorridorApartment>100,000?!<p:normal> \u0E1C\u0E21\u2026<p:normal>
+        \u0E40\u0E2D\u0E2D<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E2B\u0E37\u0E2D<p:normal> \u0E21\u0E35\u0E2D\u0E30\u0E44\u0E23<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E1C\u0E21<p:normal>\u0E44\u0E21\u0E48\u0E21\u0E35\u0E15\u0E31\u0E07\u0E08\u0E48\u0E32\u0E22<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E04\u0E34\u0E14\u0E2D\u0E22\u0E39\u0E48\u0E27\u0E48\u0E32\u0E21\u0E31\u0E19\u0E08\u0E30\u0E40\u0E1B\u0E47\u0E19\u0E41\u0E1A\u0E1A\u0E19\u0E35\u0E49<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E41\u0E15\u0E48\u0E16\u0E49\u0E32\u0E43\u0E2B\u0E49\u0E40\u0E27\u0E25\u0E32\u0E1C\u0E21\u0E2D\u0E35\u0E01\u0E2A\u0E31\u0E01\u0E19\u0E34\u0E14<p:normal>
+        \u0E1C\u0E21\u0E08\u0E30\u0E2B\u0E32\u0E21\u0E32\u0E43\u0E2B\u0E49\u0E04\u0E23\u0E31\u0E1A<p:normal>
+        \u0E2D\u0E35\u0E01\u0E2A\u0E31\u0E01\u0E2A\u0E31\u0E1B\u0E14\u0E32\u0E2B\u0E4C\u0E2B\u0E19\u0E36\u0E48\u0E07\u2014<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E0A\u0E32\u0E22\u0E43\u0E2A\u0E48\u0E2A\u0E39\u0E17"
+      <Content>k__BackingField: "\u0E17\u0E38\u0E01\u0E04\u0E19\u0E40\u0E02\u0E32\u0E01\u0E47\u0E1E\u0E39\u0E14\u0E41\u0E1A\u0E1A\u0E19\u0E35\u0E49<p:normal> 
+        \u0E25\u0E32\u0E01\u0E21\u0E31\u0E19\u0E44\u0E1B<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: "\u0E04\u0E38\u0E13"
+      <Content>k__BackingField: "\u0E2B\u0E37\u0E2D?<p:normal><sfx:bodyImpact>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "\u0E01\u0E48\u0E2D\u0E19\u0E17\u0E35\u0E48\u0E04\u0E38\u0E13\u0E08\u0E30\u0E23\u0E39\u0E49\u0E15\u0E31\u0E27<p:normal>
+        \u0E01\u0E47\u0E21\u0E35\u0E04\u0E19\u0E40\u0E2D\u0E32\u0E1C\u0E49\u0E32\u0E21\u0E32\u0E1B\u0E34\u0E14\u0E1B\u0E32\u0E01<p:normal>
+        \u0E41\u0E25\u0E30\u0E2A\u0E15\u0E34\u0E02\u0E2D\u0E07\u0E04\u0E38\u0E13\u0E01\u0E47\u0E04\u0E48\u0E2D\u0E22\u0E46<p:normal>
+        \u0E40\u0E23\u0E37\u0E2D\u0E19\u0E23\u0E48\u0E32\u0E07<p:normal> \u0E08\u0E19\u0E17\u0E38\u0E01\u0E2D\u0E22\u0E48\u0E32\u0E07\u0E01\u0E25\u0E32\u0E22\u0E40\u0E1B\u0E47\u0E19\u0E2A\u0E35\u0E14\u0E33<p:normal>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    - <CharacterName>k__BackingField: 
+      <Content>k__BackingField: "~<p:normal>BAD ENDING <p:normal>1<p:normal>~ <p:normal>\u0E08\u0E48\u0E32\u0E22\u0E2B\u0E19\u0E35\u0E49\u0E04\u0E23\u0E31\u0E49\u0E07\u0E41\u0E23\u0E01\u0E44\u0E21\u0E48\u0E17\u0E31\u0E19<set:Money:0><set:Day:1>"
+      <HideCharacter>k__BackingField: 0
+      <DialogueEvent>k__BackingField:
+        m_PersistentCalls:
+          m_Calls: []
+    position: {x: 1673, y: 173}
+    transitionNode: 1
+    entryPoint: 0
+    isCheckpoint: 0
+    disableAlreadyChosenOptions: 0
+  <PathToCheckpoint>k__BackingField: 
+  <IsNarrativeEndReached>k__BackingField: 0
+  <StartFromPreviousNarrativePath>k__BackingField: 1
+  <Characters>k__BackingField:
+  - {fileID: 11400000, guid: 2d9e0b6db5c15a745b229738e379f913, type: 2}
+  - {fileID: 11400000, guid: 06de89a7db5e9ab44b62972be8358981, type: 2}
+  - {fileID: 11400000, guid: 5ce865591ed2d4b4fbab383df7121da7, type: 2}
+  - {fileID: 11400000, guid: baf854e7b57d4df4a93e3af4ea8bd2be, type: 2}
+  - {fileID: 11400000, guid: e9cab1a7c77ce7c4e8c1c7051f1bc8e1, type: 2}

@@ -16,7 +16,7 @@ MonoBehaviour:
   speakingSound: {fileID: 8300000, guid: dec0dd068984f0c419c26b79302cd356, type: 3}
   defaultState:
     emotionLabel: 0
-    speakingSoundPitch: 1
+    speakingSoundPitch: 1.1
     reactionSound:
       enabled: 0
       value: {fileID: 0}
@@ -25,7 +25,7 @@ MonoBehaviour:
       value: {fileID: -6594197625193702467, guid: 1e67e64d39bbbb14992460f7f8c72160, type: 3}
   states:
   - emotionLabel: 2
-    speakingSoundPitch: 1
+    speakingSoundPitch: 1.15
     reactionSound:
       enabled: 0
       value: {fileID: 0}
@@ -41,7 +41,7 @@ MonoBehaviour:
       enabled: 1
       value: {fileID: 7585004457853363654, guid: 3673605abd80ce844853fbdd87056380, type: 3}
   - emotionLabel: 10
-    speakingSoundPitch: 1
+    speakingSoundPitch: 1.2
     reactionSound:
       enabled: 0
       value: {fileID: 0}
@@ -49,7 +49,7 @@ MonoBehaviour:
       enabled: 1
       value: {fileID: 7840707906179553851, guid: 93cc706d1179c594b9b8dcfcea4bc5dc, type: 3}
   - emotionLabel: 12
-    speakingSoundPitch: 1
+    speakingSoundPitch: 1.1
     reactionSound:
       enabled: 0
       value: {fileID: 0}
@@ -57,18 +57,50 @@ MonoBehaviour:
       enabled: 1
       value: {fileID: 2577353762634293905, guid: a4c299a84a0000b49a3e2d292fde68eb, type: 3}
   - emotionLabel: 5
-    speakingSoundPitch: 1
+    speakingSoundPitch: 1.25
     reactionSound:
       enabled: 0
       value: {fileID: 0}
     characterFace:
       enabled: 1
-      value: {fileID: 2577353762634293905, guid: a4c299a84a0000b49a3e2d292fde68eb, type: 3}
+      value: {fileID: 5714794159671883661, guid: 54699c9e6f72e4643872321f55911e7d, type: 3}
+  - emotionLabel: 6
+    speakingSoundPitch: 1.15
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: 8012111066737878732, guid: cbea66f60c80f9c42b726f0577c6b1ea, type: 3}
   - emotionLabel: 14
+    speakingSoundPitch: 1.2
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: -5761621889692574603, guid: 6e8a9fbab503aa34a815eeeb3af1a218, type: 3}
+  - emotionLabel: 9
+    speakingSoundPitch: 1.1
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: -1100203057350224797, guid: d48b96a5355f659478df85fc846c74d6, type: 3}
+  - emotionLabel: 8
     speakingSoundPitch: 1
     reactionSound:
       enabled: 0
       value: {fileID: 0}
     characterFace:
       enabled: 1
-      value: {fileID: -4443561769981956324, guid: 07f6bf44aa0c900449929dd85c37107a, type: 3}
+      value: {fileID: -8287212491925991918, guid: 6660a03444dc0e248b63ffb88cf537d2, type: 3}
+  - emotionLabel: 1
+    speakingSoundPitch: 1.1
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: 0}

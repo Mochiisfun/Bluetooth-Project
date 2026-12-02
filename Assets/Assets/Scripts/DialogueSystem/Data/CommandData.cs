@@ -31,7 +31,8 @@ namespace DialogueSystem.Data
         Animation, //must execute
         Event, //must execute
         VariableAdd, //must execute
-        VariableSet //must execute
+        VariableSet, //must execute
+        BackgroundChange //must execute
     }
 
     public enum TextAnimationType

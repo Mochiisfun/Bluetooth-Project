@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10a856104a895dc44bad575fdc4d698b, type: 3}
+  m_Name: AltOLCharacterScriptableObject 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.CharacterData
+  characterName: "\u0E2A\u0E32\u0E27\u0E2D\u0E2D\u0E1F\u0E1F\u0E34\u0E28"
+  speakingSound: {fileID: 8300000, guid: dec0dd068984f0c419c26b79302cd356, type: 3}
+  defaultState:
+    emotionLabel: 0
+    speakingSoundPitch: 1.3
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: 3973409921656755561, guid: d30181aef8e9c08498c4748661c72c7c, type: 3}
+  states:
+  - emotionLabel: 2
+    speakingSoundPitch: 1.4
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: 1992603217875026036, guid: ce17a594d1254b043805f77a311d7dbf, type: 3}
+  - emotionLabel: 4
+    speakingSoundPitch: 1
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: 7585004457853363654, guid: 3673605abd80ce844853fbdd87056380, type: 3}
+  - emotionLabel: 10
+    speakingSoundPitch: 1.2
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: 7840707906179553851, guid: 93cc706d1179c594b9b8dcfcea4bc5dc, type: 3}
+  - emotionLabel: 12
+    speakingSoundPitch: 1.2
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: -4705845774637369123, guid: 9f923f53455c39a4eaa11293276a9668, type: 3}
+  - emotionLabel: 5
+    speakingSoundPitch: 1.25
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: 5714794159671883661, guid: 54699c9e6f72e4643872321f55911e7d, type: 3}
+  - emotionLabel: 6
+    speakingSoundPitch: 1.15
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: 8012111066737878732, guid: cbea66f60c80f9c42b726f0577c6b1ea, type: 3}
+  - emotionLabel: 14
+    speakingSoundPitch: 1.2
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: -5761621889692574603, guid: 6e8a9fbab503aa34a815eeeb3af1a218, type: 3}
+  - emotionLabel: 9
+    speakingSoundPitch: 1.1
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: -1100203057350224797, guid: d48b96a5355f659478df85fc846c74d6, type: 3}
+  - emotionLabel: 8
+    speakingSoundPitch: 1
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: -8287212491925991918, guid: 6660a03444dc0e248b63ffb88cf537d2, type: 3}

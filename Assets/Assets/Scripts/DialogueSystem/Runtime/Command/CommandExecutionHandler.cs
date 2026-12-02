@@ -70,6 +70,9 @@ namespace DialogueSystem.Runtime.Command
                     case DialogueCommandType.VariableSet:
                         newCommand = CommandFactory.CreateVariableSetCommand(commandData);
                         break;
+                    case DialogueCommandType.BackgroundChange:
+                        newCommand = CommandFactory.CreateBackgroundChangeCommand(commandData);
+                        break;
                     default:
                         newCommand = new NullCommand(commandData.StartPosition, commandData.MustExecute);
                         break;

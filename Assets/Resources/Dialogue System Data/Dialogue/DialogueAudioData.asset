@@ -18,3 +18,21 @@ MonoBehaviour:
   soundEffectList:
   - name: click
     audioClip: {fileID: 8300000, guid: 259fd810bf390cf4ebe1220e3be1a0b7, type: 3}
+  - name: doorbell
+    audioClip: {fileID: 8300000, guid: 7e328a6190a702740a75ec090bfa53c9, type: 3}
+  - name: knock
+    audioClip: {fileID: 8300000, guid: fe4464ea3295a814e8bd09bf31ef65ba, type: 3}
+  - name: openDoor
+    audioClip: {fileID: 8300000, guid: 6d3df440379f46f4e8d2d838a8157679, type: 3}
+  - name: closeDoor
+    audioClip: {fileID: 8300000, guid: ecc373b133ea9ec4c8f536d0bece280b, type: 3}
+  - name: running
+    audioClip: {fileID: 8300000, guid: 79fc60d300aa08042baf6aa2e402da47, type: 3}
+  - name: openShopDoor
+    audioClip: {fileID: 8300000, guid: b568345ab012461408fc612a92550c7d, type: 3}
+  - name: bodyImpact
+    audioClip: {fileID: 8300000, guid: f34cbb32d72f91442a1c70de14c5ab2a, type: 3}
+  - name: microwaveEnd
+    audioClip: {fileID: 8300000, guid: 484742c0db4447048a84bf0aa753fbef, type: 3}
+  - name: cameraShutter
+    audioClip: {fileID: 8300000, guid: 4115d08f74031884ea2629d87fbc8709, type: 3}

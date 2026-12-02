@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10a856104a895dc44bad575fdc4d698b, type: 3}
+  m_Name: Co-worker
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem.Data.CharacterData
+  characterName: "\u0E1E\u0E19\u0E31\u0E01\u0E07\u0E32\u0E19\u0E0A\u0E32\u0E22"
+  speakingSound: {fileID: 0}
+  defaultState:
+    emotionLabel: 0
+    speakingSoundPitch: 1.131
+    reactionSound:
+      enabled: 0
+      value: {fileID: 0}
+    characterFace:
+      enabled: 1
+      value: {fileID: -2891974624246234680, guid: b8e5beecd703dfe4d80cb8479eda5cfa, type: 3}
+  states: []
